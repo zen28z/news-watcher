@@ -1,5 +1,335 @@
 [
   {
+    "id": "fffde962eb42061b3f573e7eaded6e49379fa2c5",
+    "source": "Yahoo!ニュース 経済",
+    "title": "中国バイドゥのロボタクシー、世界30都市に展開　ドバイで車両倍増、ロンドンでも実証(36Kr Japan)",
+    "summary": "中国の検索・AI大手バイドゥ（百度）は11月16日、2026年7～9月期の決算を発表した。売上高は308億1000万元（約7400億円）と前年同期比1％減、親会社株主に帰属する純利益は13億9500万",
+    "link": "https://news.yahoo.co.jp/articles/958d26d4610ed477eb40374a651bb532e3170ad4?source=rss",
+    "published": "2026-11-30T03:02:36+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "51ba5392c1b95696995b98a6ad398990859ca920",
+    "source": "Yahoo!ニュース 経済",
+    "title": "ホンダ「アコード」が4年目の大幅改良!? デザイン刷新＋2.0Lハイブリッド追加へ！日本導入はあるか？【中国市場】(MotorFan)",
+    "summary": "ホンダのグローバルセダン「アコード」が、中国市場で大胆な変貌を遂げようとしている。デビューから4年足らずで2度目の改良に踏み切る広汽ホンダの主力セダン。中国当局への届出資料から判明した最新情報をもとに",
+    "link": "https://news.yahoo.co.jp/articles/9be9a5884af6fb7897e19544188fc5457e422242?source=rss",
+    "published": "2026-11-30T03:00:31+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "c72ce65b47cba205d86d89c5703805f7050ef19a",
+    "source": "Yahoo!ニュース 国際",
+    "title": "ガザ侵攻に反対する「スタバ不買」から３年、特にインドネシアとマレーシアではいまだに赤字(オルタナ)",
+    "summary": "記事のポイント①23年10月のガザ攻撃を機にイスラム社会でスターバックスの不買が起きた②3年が経ってもインドネシアとマレーシアのスタバ運営会社は赤字が続く③その間に地元の新興コーヒーチェーンが台頭し、",
+    "link": "https://news.yahoo.co.jp/articles/d85ed904c07b8c4502bfd4723405e1ae0d0701a7?source=rss",
+    "published": "2026-11-30T03:00:00+00:00",
+    "matched_keywords": [
+      "インドネシア"
+    ]
+  },
+  {
+    "id": "af4d86b2a7624c675e15a7f3e820073b2ea6e4d9",
+    "source": "Yahoo!ニュース 国際",
+    "title": "北朝鮮　金総書記が訪中へ 習主席が「国賓」として招待(テレビ朝日系（ANN）)",
+    "summary": "北朝鮮の国営メディアは金正恩総書記がまもなく中国を訪問すると発表しました。 朝鮮中央通信は30日、金総書記の訪中について、習近平国家主席の招待だと伝えました。 訪中時期は「まもなく」とされていて、具体",
+    "link": "https://news.yahoo.co.jp/articles/538aaa3f0a56096ad7d415cb5c974a1c11e23b8c?source=rss",
+    "published": "2026-11-30T02:59:57+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "2e4721f22858515c7c33ee2901d0b7f2b6b39a4f",
+    "source": "Yahoo!ニュース 国際",
+    "title": "中国共産党、金正恩氏の国賓訪問を発表(共同通信)",
+    "summary": "【北京共同】中国共産党の中央対外連絡部は30日、北朝鮮の金正恩朝鮮労働党総書記が習近平国家主席の招待で近く国賓として訪中すると発表した。韓国統一省によると、金氏が最高指導者となって以降、国賓として訪中",
+    "link": "https://news.yahoo.co.jp/articles/d83b6055126db1ac544e6d44032ca7c30fce538b?source=rss",
+    "published": "2026-11-30T02:59:41+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "62d863c1ee630a0a26bbb5dd60c803f0ab9e54ba",
+    "source": "Yahoo!ニュース 国内",
+    "title": "中国籍の男を再逮捕　銀座で妨害電波を発したか 50分に約440件メール送信(テレビ朝日系（ANN）)",
+    "summary": "東京・銀座で強力な電波を発して携帯電話の通信を妨害したとして中国籍の男が再逮捕されました。 于海(う・かい)容疑者(31)は1月、中央区銀座で車に積んだ無線設備から無許可で通信を妨害する電波を発した疑",
+    "link": "https://news.yahoo.co.jp/articles/9a3cfbf4b5572ebeb290c9c8910347b2d74d9d67?source=rss",
+    "published": "2026-11-30T02:58:12+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "067bc96e0626d24d16ad2ece7483387751ba8ba3",
+    "source": "Yahoo!ニュース 国際",
+    "title": "「欧州は移民で死んだ」藤原正彦が警告する外国人受け入れの末路(WEB Voice)",
+    "summary": "少子高齢化が進む日本にとって、外国人労働者や移民の受け入れは避けて通れない課題となっています。しかし、移民政策は社会に何をもたらすのでしょうか。お茶の水女子大学名誉教授の藤原正彦氏は、ドイツのメルケル",
+    "link": "https://news.yahoo.co.jp/articles/065b435b5f64a33c37b1d21ca1176598e54cb282?source=rss",
+    "published": "2026-11-30T02:55:31+00:00",
+    "matched_keywords": [
+      "外国人労働者"
+    ]
+  },
+  {
+    "id": "0c1aba48a66cd8bd39904d0aaa207482c5ae1c6f",
+    "source": "NHKニュース",
+    "title": "北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア",
+    "summary": "中国の国営メディアは北朝鮮のキム・ジョンウン（金正恩）総書記が国賓として中国を訪問すると伝えました。\n\nアメリカのトランプ大統領がキム総書記との会談に意欲を示すなか、米中の首脳は今月に続いて来月も会談…",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261130de83446",
+    "published": "2026-11-30T02:48:26+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "1150b97055d5df344140db96283608e57fd9f8ae",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩氏の訪中発表受け「北朝鮮と関係国の対話支持」　韓国統一部(聯合ニュース)",
+    "summary": "【ソウル聯合ニュース】北朝鮮と中国が金正恩（キム・ジョンウン）国務委員長（朝鮮労働党総書記）の訪中を発表したことについて、韓国統一部の尹敏灝（ユン・ミンホ）報道官は30日の記者会見で、「政府は北と関係",
+    "link": "https://news.yahoo.co.jp/articles/5fcbff663da345af657ad1ac68fe82b217119b50?source=rss",
+    "published": "2026-11-30T02:42:38+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0af9f08a17fa0bbf8ff03d9cc06eacfa6f595d1c",
+    "source": "Yahoo!ニュース 経済",
+    "title": "中国海軍の「異様な軍艦」が日本に超接近！ 海自艦が真横から撮影した画像が公開される(乗りものニュース)",
+    "summary": "防衛省・統合幕僚監部は2026年11月26日、鹿児島県の喜界島沖で、中国海軍の艦艇1隻を確認したと発表し、自衛隊が撮影した当該艦艇の画像を公開しました。【画像】怪しすぎる外観..これが海自が撮影した中",
+    "link": "https://news.yahoo.co.jp/articles/ec37e9b058c6bfe1a1b1bd254ee0512191a27749?source=rss",
+    "published": "2026-11-30T02:42:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "b287e53600f1d5d798eaea84128a6717d7aceb57",
+    "source": "Yahoo!ニュース 国際",
+    "title": "行き過ぎた標準語の徹底方針で、方言を話した中国の生徒に反省文　「四川省に生まれたのが悪いのか」(クーリエ・ジャポン)",
+    "summary": "中国南西部の四川省の学校で、休み時間に四川方言を話した生徒が処分され、謝罪を求められた。地元当局は、この処分は「行き過ぎ」だったと認めた。【画像】行き過ぎた標準語の徹底方針で、方言を話した中国の生徒に",
+    "link": "https://news.yahoo.co.jp/articles/03d43d6d9a8233078c94ada6211a8b592644f7d5?source=rss",
+    "published": "2026-11-30T02:40:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "301fdeea866ecb2e49bed7a0f4cb24a3cadb0f73",
+    "source": "Yahoo!ニュース 国際",
+    "title": "ハシナ元首相が亡命終了を表明　帰国を前に緊張高まるバングラ(AP通信)",
+    "summary": "ゴパルガンジ、バングラデシュ、11月30日 (AP) ー バングラデシュのシェイク・ハシナ元首相の亡命先インドからの帰国を前にした29日、バングラデシュ中部のシャリアトプルで与党支持者とハシナ元首相支",
+    "link": "https://news.yahoo.co.jp/articles/18a11d1d61ed5d73136a8198dee6206d3b4537b9?source=rss",
+    "published": "2026-11-30T02:35:10+00:00",
+    "matched_keywords": [
+      "バングラデシュ"
+    ]
+  },
+  {
+    "id": "39de62aa4ac60a7e30be5ea88d40c2db6a58f409",
+    "source": "Yahoo!ニュース 国内",
+    "title": "1月も「偽基地局」通信妨害疑い　中国籍の男再逮捕、アプリで作動(共同通信)",
+    "summary": "携帯電話基地局を装う「偽基地局」を巡る事件で、1月にも東京・銀座の路上でNTTドコモの通信を妨害したとして、警視庁保安課は30日までに、電波法違反の疑いで、中国籍の無職于海容疑者（31）＝東京都北区＝",
+    "link": "https://news.yahoo.co.jp/articles/b2e08fb5488f1036a1571bcda825a13cf91c5d39?source=rss",
+    "published": "2026-11-30T02:31:15+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "5db887f502758f279a8c6ed3e133f51f02d4fef9",
+    "source": "東洋経済オンライン",
+    "title": "高市総理だけじゃない…APEC首脳会議で中国が見せた\"もう1つの冷遇\" フィリピンとの微妙な関係 | 政治・経済・投資 | 東洋経済オンライン",
+    "summary": "11月のAPEC首脳会議で日中関係に大きなサプライズはなかった一方､中国のフィリピンへの冷遇ぶりが目立ちました。ただ､中国はフィリピンを\"冷遇しきれない\"複雑な事情も抱えています。",
+    "link": "https://toyokeizai.net/articles/-/966023?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published": "2026-11-30T02:30:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "7ee37030a2c163031f7170f9a67edf064c65b83c",
+    "source": "毎日新聞",
+    "title": "北朝鮮の金正恩氏が訪中へ　中国が発表　習近平国家主席が招待",
+    "summary": "",
+    "link": "https://mainichi.jp/articles/20261130/k00/00m/030/022000c",
+    "published": "2026-11-30T02:24:24+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "ea44fc7cc51fe1ec087d38b73ab2a4d63248e26f",
+    "source": "Yahoo!ニュース 経済",
+    "title": "法務省出入国在留管理庁・外務省、ウズベキスタンでの海外育成現場「ウズベキスタン プラウドアカデミー」を視察（株式会社Proud Partners）(Yahoo!ニュース PR［PR］)",
+    "summary": "人手不足が問題となっているトラック・物流業界に向け、ウズベキスタンから「即戦力特定技能人財」を育てて送り出す取り組みが進んでいる。この現場を、法務省出入国在留管理庁と外務省の担当者が現地視察した。なぜ",
+    "link": "https://news.yahoo.co.jp/articles/fb28ec010bc12f7df0afaca03d51a71456afd1ff?source=rss",
+    "published": "2026-11-30T02:20:48+00:00",
+    "matched_keywords": [
+      "特定技能"
+    ]
+  },
+  {
+    "id": "8defb49e11a4850708dede5ea20ebb40cc7f5578",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩氏の訪中発表受け「中国と緊密に意思疎通」　韓国大統領府(聯合ニュース)",
+    "summary": "【ソウル聯合ニュース】韓国青瓦台（大統領府）のキム・ソンワン報道官は30日の記者会見で、北朝鮮の金正恩（キム・ジョンウン）国務委員長（朝鮮労働党総書記）の中国訪問が発表されたことについて、「（金氏の訪",
+    "link": "https://news.yahoo.co.jp/articles/5696593895281a69675fba89299ac080ce43c78e?source=rss",
+    "published": "2026-11-30T02:14:38+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "791ef4037b8bb014120444f07d735f65054a3e39",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩氏が中国を国賓訪問へ　北朝鮮も発表、習氏招待　10月の丹東訪問に続き今年2回目(産経新聞)",
+    "summary": "【北京＝三塚聖平、ソウル＝時吉達也】中国共産党の対外交流部門、中央対外連絡部は30日、北朝鮮の金正恩（キム・ジョンウン）朝鮮労働党総書記が中国を訪問すると発表した。中国国営新華社通信が伝えた。習近平国",
+    "link": "https://news.yahoo.co.jp/articles/22c0b41813eccfbe8e75de2dbff6207925f82f5c?source=rss",
+    "published": "2026-11-30T02:14:18+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "186fa889f759b692b571f362c7ddabeb7304e54c",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩氏　習近平氏の招きで近く訪中＝北朝鮮メディア(聯合ニュース)",
+    "summary": "【ソウル聯合ニュース】北朝鮮の朝鮮中央通信は30日、金正恩（キム・ジョンウン）国務委員長（朝鮮労働党総書記）が中国の習近平国家主席の招きを受け、近く訪中すると報じた。 具体的な日程は明らかにしなかった",
+    "link": "https://news.yahoo.co.jp/articles/7c0e8910f053d4797352131a62b6ce928aff6745?source=rss",
+    "published": "2026-11-30T01:56:55+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "8f64930ef5d6ee0c600ab057151023a2839460d7",
+    "source": "Yahoo!ニュース 国際",
+    "title": "ミチッキ郡長「48年間日本にLNGを供給、地震でも輸送止まらず」(朝鮮日報日本語版)",
+    "summary": "米アラスカ州南部に位置するキナイペニンシュラ郡のピーター・ミチッキ（Peter Micciche）郡長は、LNG産業の現場を知る生き証人と言っても過言ではない。【図】ベトナム南北高速鉄道建設事業",
+    "link": "https://news.yahoo.co.jp/articles/6055a5c4f5dd352becf0cadeeabbbced8c831af9?source=rss",
+    "published": "2026-11-30T01:55:00+00:00",
+    "matched_keywords": [
+      "ベトナム"
+    ]
+  },
+  {
+    "id": "ac8297329cc3d56aa6a9bca786c61ee3b14792a2",
+    "source": "Yahoo!ニュース 国内",
+    "title": "「偽基地局」で携帯通信妨害疑い、男再逮捕(共同通信)",
+    "summary": "携帯電話基地局を装う「偽基地局」を巡る事件で、1月に東京・銀座で不法電波によってNTTドコモの通信を妨害したとして、警視庁は30日までに、電波法違反の疑いで中国籍の無職于海容疑者（31）を再逮捕した。",
+    "link": "https://news.yahoo.co.jp/articles/8f0916ecf500f1e833d38ea4fc42013290a2db04?source=rss",
+    "published": "2026-11-30T01:51:30+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "b68724f0cdadaff81225bd4f5a17f8c6bb9dc403",
+    "source": "Yahoo!ニュース 国際",
+    "title": "中国「金正恩委員長、習近平主席の招待で中国を国賓訪問する予定」(中央日報日本語版)",
+    "summary": "北朝鮮の金正恩（キム・ジョンウン）国務委員長が中国の習近平国家主席の招待を受けて中国を国賓訪問すると、中国国営の新華社通信が30日報じた。中国共産党中央委員会対外連絡部の報道官は同日、「習近平主席の招",
+    "link": "https://news.yahoo.co.jp/articles/f34925aa2bc703519770f9e8601a5d936e0bd1bd?source=rss",
+    "published": "2026-11-30T01:44:34+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "2f3c81bdf7ec16883727d1ad63ea6abbafe30590",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩氏が中国訪問へ　10月の丹東訪問に続き(産経新聞)",
+    "summary": "【北京＝三塚聖平】中国共産党の対外交流部門、中央対外連絡部は30日、北朝鮮の金正恩（キム・ジョンウン）朝鮮労働党総書記が中国を訪問すると発表した。中国国営新華社通信が伝えた。具体的な訪問日程や訪問先に",
+    "link": "https://news.yahoo.co.jp/articles/b719f1b8d402a47078fe26bd51338c297a6b67c2?source=rss",
+    "published": "2026-11-30T01:42:56+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "d4d308fd9c6f5c7a7639e2291567da1225e699b2",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩氏、中国訪問へ　10月以来、習主席の招待(共同通信)",
+    "summary": "【北京共同】中国国営通信新華社は30日、北朝鮮の金正恩朝鮮労働党総書記が中国の習近平国家主席の招待で訪中すると報じた。北朝鮮メディアによると近く訪中する。習氏と会談する見通し。金氏は10月に中国遼寧省",
+    "link": "https://news.yahoo.co.jp/articles/f870fa343d97601c3742310547b8b1846c64d8cd?source=rss",
+    "published": "2026-11-30T01:41:20+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0690411532ee057f305a37225736431423675c08",
+    "source": "朝日新聞",
+    "title": "北朝鮮の金正恩氏が中国を国賓訪問へ　習近平氏の招きで　新華社報道",
+    "summary": "",
+    "link": "http://www.asahi.com/articles/ASVCZ0FH1VCZUHBI00RM.html?ref=rss",
+    "published": "2026-11-30T01:36:58+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "e5c2fc866f254df0909c196ecd14b6dcbef5b1bf",
+    "source": "朝日新聞",
+    "title": "北朝鮮の金正恩氏が中国を国賓訪問へ　習近平氏の招きで　新華社報道",
+    "summary": "",
+    "link": "https://www.asahi.com/articles/ASVCZ0FH1VCZUHBI00RM.html?ref=rss",
+    "published": "2026-11-30T01:36:58+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "23c4c2893cea4bc88a8af498c90b8ff99d305372",
+    "source": "Yahoo!ニュース 国際",
+    "title": "サッカーコート14面分の広さ…自動車1万800台を載せる現代グロービスの自動車運搬船(中央日報日本語版)",
+    "summary": "26日、中国・広州の広州船舶国際造船所。この日命名式を終えた現代グロービスの自動車運搬船「グロービスナビス号」に上がると、先が見えないほど長く伸びた貨物デッキが姿を表わした。ただ車を載せるための目的で",
+    "link": "https://news.yahoo.co.jp/articles/45fde65a5cb57757608f446775ff7bd47395221d?source=rss",
+    "published": "2026-11-30T01:36:54+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "21165d99b485d2e3c5a721a55cdc7f533a45c55d",
+    "source": "Yahoo!ニュース 国際",
+    "title": "【速報】金正恩総書記｢まもなく｣訪中へ　中国 習主席が国賓として招待(テレビ朝日系（ANN）)",
+    "summary": "北朝鮮の国営メディアは、金正恩総書記がまもなく中国を訪問すると発表しました。 朝鮮中央通信は、きょう、金総書記の訪中について習近平国家主席の招待だと伝えました。 訪中時期は｢まもなく｣とされていて、具",
+    "link": "https://news.yahoo.co.jp/articles/3a1497ce7ffe1beb5daf609b14d16eaab549b34e?source=rss",
+    "published": "2026-11-30T01:29:48+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0e72018f899217d6a09b3469c573ed3a4433c0c7",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩氏が「近く訪中」と朝鮮中央通信(共同通信)",
+    "summary": "【北京共同】北朝鮮の朝鮮中央通信は30日、金正恩朝鮮労働党総書記が近く中国を訪問すると報じた。",
+    "link": "https://news.yahoo.co.jp/articles/6246d627eb0db8d07e3f41ee1752389d9168209d?source=rss",
+    "published": "2026-11-30T01:24:16+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "bf6db3addca2a2e7da8cfba91b46dddeb864928d",
+    "source": "ハフポスト日本版",
+    "title": "栗原はるみ、自宅の庭の果実を「ずっとカボスだと思っていたら…」⇒意外な正体に「立派」「鮮やかな橙色」の声",
+    "summary": "<div class=\"content-list-component text\"><p>料理研究家の栗原はるみさんが11月17日、Instagramを更新。自宅の庭で実った橙（だいだい）の写真を公開しました。</p><p>【画像】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6afdba42e4b02da00c03c684\" rel=\"noopener noreferrer\" target=\"_blank\">カボスだと思っていた果実の正体は…</a></p><p>栗原さんは「みなさんおはようございます。昨日は朝から雲一つない青空が！あたたかな朝でほっとしました」とつづり、写真を投稿。枝にたくさん実ったオレンジ色の果実が写っています。</p><p>果実について栗原さんは、「ずっとカボスだと思っていたら橙でした」とコメント。「これから料理に使ってみますねー」とつづりました。</p><p>鮮やかな橙色の実には、「橙が立派ですね」「とても大きくて美味しそうですね」「鮮やかな橙色ですね」などの声が寄せられています。</p><p><a href=\"https://mikkabimikan.jp/picture_books/CitrusAurantium\" rel=\"noopener noreferrer\" target=\"_blank\">橙</a>（だいだい）はミカン科の柑橘。1個の大きさは8センチ程度で、約250グラムといわれています。味は酸味が強く、苦みも含むため、生のまま食べるのには適しておらず、ポン酢やマーマレードなどにして利用されることが多いようです。</p><p>また、原産地はインドのヒマラヤ地方といわれ、日本には中国を経由して入ってきたと伝えられています。</p><p>【あわせて読みたい】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6af98daae4b0016f2eb7f9df?origin=home-arts-culture-unit\" target=\"_self\">ロッチ・コカド、バーバリーの“チェック柄シャツ”をミシンで大胆リメイク</a></p></div><!-- start relEntries --><div class=\"related-entries related-entries--thumbs related-entries--recirc yr-related-entries\"><h3 class=\"related-entries__head\">Related...</h3><ul class=\"related-entries__list\"><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afdba42e4b02da00c03c684\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6aaebd293c0000bd6c4e7848.jpg?cache=iL69hTpiC2&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afdba42e4b02da00c03c684\">【画像】栗原はるみ、自宅の庭で“カボスだと思っていた果実”の正体は橙だった⇒「立派」「鮮やかな橙色」と反響</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afc431be4b04eba4d47233e\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/68c8bddb190000f6de34d131.jpg?cache=QYM6m6c6ER&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afc431be4b04eba4d47233e\">伊藤かずえ、35年乗る愛車「シーマ」を点検⇒タイヤに“大事件”も、洗浄で輝く姿に「全然違う」</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afc6b8ee4b02da00c01e2b8\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6978b80a1b0000fc756fe061.jpg?cache=DCmF8bM744&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afc6b8ee4b02da00c01e2b8\">高島礼子、なんばパークスの“光の滝”で笑顔⇒焼肉＆リーガロイヤルのわらび餅に「言う事なしの大阪三昧」の声</a></li></ul></div><!-- end relEntries --><p><a href=\"https://www.huffingtonpost.jp/entry/story_jp_6afdb8a9e4b076227f02d9b6\">...クリックして全文を読む</a></p>",
+    "link": "https://www.huffingtonpost.jp/entry/story_jp_6afdb8a9e4b076227f02d9b6",
+    "published": "2026-11-30T01:19:53+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
     "id": "e9b2c2d8e7f6a2c17d996e39440814becf60618b",
     "source": "Yahoo!ニュース 地域",
     "title": "【火事】光で民家全焼、周辺の4棟も焼ける(中国新聞デジタル)",
@@ -9987,259 +10317,6 @@
     "published": "2026-11-16T03:13:14+00:00",
     "matched_keywords": [
       "中国"
-    ]
-  },
-  {
-    "id": "c6845c4a2b3c4452049fc17f6efa57048a49ff0c",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「私益追求」疑惑が浮上…「ラトニック米商務長官、中国へのAI迂回供給企業と関係」（2）(中央日報日本語版)",
-    "summary": "◆ジェンスン・フアン氏が復帰？…米財務長官「社外からCEOを迎えるべき」こうした中、英日刊紙フィナンシャルタイムズ（FT）は同日、複数の情報筋を引用し、ジェンスン・フアン氏が退任してわずか4日後に復帰",
-    "link": "https://news.yahoo.co.jp/articles/268a1118ce5eacfcb2c863a17cb8a241c512ff0a?source=rss",
-    "published": "2026-11-16T03:04:48+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "fdaa1f7046ce0afafe7e27d854576954b2cce545",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「私益追求」疑惑が浮上…「ラトニック米商務長官、中国へのAI迂回供給企業と関係」（1）(中央日報日本語版)",
-    "summary": "ジェンスン・フアン前エヌビディア最高経営責任者（CEO）の「中国スパイ」関与の可能性をめぐり窮地に追い込まれているラトニック米商務長官の投資会社が、中国に人工知能（AI）半導体技術を供給できる東南アジ",
-    "link": "https://news.yahoo.co.jp/articles/2ccade8cf65936c62110479afc641f05ecc94d4a?source=rss",
-    "published": "2026-11-16T03:04:39+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "bd7799c6d63349e12f4a81d9bde6b73e3a070a01",
-    "source": "Yahoo!ニュース 国内",
-    "title": "日中首脳会談 困難な見通し　高市総理 ASEAN関連首脳会議へ(テレビ朝日系（ANN）)",
-    "summary": "高市総理大臣は16日午前、ASEAN関連首脳会議が行われるフィリピンに向けて出発しました。日中首脳会談の実現は困難な見通しです。 中国との首脳会談を模索した高市総理ですが、ASEANに出席する李強首相",
-    "link": "https://news.yahoo.co.jp/articles/394ea1d3cfe00c4c4153d71d23c2802329ce387c?source=rss",
-    "published": "2026-11-16T03:01:15+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "8487b46633869ac90513630fc943247a2dff3cb1",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国、「単独主義」米国をけん制　ASEANと首脳会議(共同通信)",
-    "summary": "【マニラ共同】中国と東南アジア諸国連合（ASEAN）は16日、フィリピンの首都マニラで首脳会議を開いた。中国の李強首相が出席し「国際社会では単独主義や保護主義の動きが起きている」と米国をけん制した。中",
-    "link": "https://news.yahoo.co.jp/articles/96f1a531e6c0e369777e61081475cf7b35125a3f?source=rss",
-    "published": "2026-11-16T02:24:55+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "aeb31e219e6960bc639c14366bdd5a2e95718608",
-    "source": "GIGAZINE",
-    "title": "NVIDIA製半導体の中国への出荷疑惑があるMegaspeedが「法に基づいて適切に運営している」と声明を発表",
-    "summary": "NVIDIAのCEOを辞任したジェンスン・フアン氏の不倫相手で、アメリカ当局に中国のスパイだと断定されたアリス・フアン氏について、所属先だったとみられるシンガポールのデータセンター企業・Megaspeedが「アリス・フアン氏は2025年8月に退職済み」と明らかにしました。また、NVIDIA製半導体を中国に出荷していた疑いがかけられていることに対して、「アメリカの法律に従って適切に事業を運営している」と主張する声明を発表しています。<p><b><a href=\"https://gigazine.net/news/20261116&#45;megaspeed&#45;says&#45;alice&#45;huang&#45;left&#45;in&#45;2025/\">続きを読む...</a></b></p>",
-    "link": "https://gigazine.net/news/20261116-megaspeed-says-alice-huang-left-in-2025/",
-    "published": "2026-11-16T02:23:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "03d7e914c93963586a94dfccc509e79e4ce631c1",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ、19日に史上初の3カ国首脳会談…世界3大核保有国首脳が対面(朝鮮日報日本語版)",
-    "summary": "米国のドナルド・トランプ大統領と中国の習近平国家主席、ロシアのウラジーミル・プーチン大統領が19日、中国・深センで史上初の3カ国首脳会談を開く。世界最大の核兵器保有国である3カ国の首脳が一堂に会し、核",
-    "link": "https://news.yahoo.co.jp/articles/557c4ce60af982d0403f9050fa672128ddb3f279?source=rss",
-    "published": "2026-11-16T02:22:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "3857134697a3fb6409492c453222010312e3e539",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中、軍事衝突防ぐ覚書協議か　首脳会談前、難航と報道(共同通信)",
-    "summary": "【香港共同】香港英字紙サウスチャイナ・モーニング・ポストは15日、中国・深センで19日に開催される米中首脳会談を前に、米中両国が軍事的な衝突などを防ぐための覚書について協議していると報じた。関係者の話",
-    "link": "https://news.yahoo.co.jp/articles/419b4432e63a6d36153fa51cda3c38d7f44f90b5?source=rss",
-    "published": "2026-11-16T02:17:31+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b05720ec30590c6fbd28100c75e77177306d2e5f",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米財務長官「エヌビディアは外部からCEOを招くべき」…中国への迂回輸出疑惑で説明要求(中央日報日本語版)",
-    "summary": "スコット・ベッセント米財務長官が、ジェンスン・フアン前最高経営責任者（CEO）の辞任で混乱に陥っているエヌビディアに対し、外部人材の登用による抜本的な刷新を求めた。中国への先端半導体の迂回輸出疑惑につ",
-    "link": "https://news.yahoo.co.jp/articles/30216470e35479f335caaf097e18f8f26f0748bf?source=rss",
-    "published": "2026-11-16T02:15:20+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "bfa23fffa9e3e05b3fcdd270291b838f094da919",
-    "source": "Yahoo!ニュース 国際",
-    "title": "エヌビディアCEOの「後任は社外から」米財務長官　中国に半導体を迂回輸出か(テレビ朝日系（ANN）)",
-    "summary": "アメリカのベッセント財務長官は、エヌビディアのジェンスン・フアンCEOが辞任した問題を巡り、刷新が必要だとして「後任は社外から人材を探す必要がある」とアメリカメディアのインタビューで答えました。【画像",
-    "link": "https://news.yahoo.co.jp/articles/0953628c52eac371ef75f779d07cce957de9a521?source=rss",
-    "published": "2026-11-16T02:06:17+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "a77a56e47fac2bde3fcecbdf5be714d340a24a1d",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国、AI技術獲得へ国家総動員戦…「ハッカーの数はFBIの50倍」(中央日報日本語版)",
-    "summary": "米国で「中国の諜報戦」に対する警戒感が高まっている。エヌビディアのジェンスン・フアン前最高経営責任者（CEO）と中国人女性アリス・フアン氏（中国名・黄楽）の不倫スキャンダルをきっかけに、エヌビディアの",
-    "link": "https://news.yahoo.co.jp/articles/22641b7c0612e2cb63e71336e42b0ace14c04b84?source=rss",
-    "published": "2026-11-16T02:03:52+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "ff5b4dbc673262fba53636f8d22c9a7360dff21e",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国も米中ロ首脳会談を発表　深センで19日(共同通信)",
-    "summary": "【北京共同】中国外務省は16日、習近平国家主席が19日に中国・深センで、米国のトランプ大統領とロシアのプーチン大統領との3カ国首脳会談を行うと発表した。3カ国首脳による正式な会談は初めて。深センで18",
-    "link": "https://news.yahoo.co.jp/articles/1278cbeb4b013d738cdd2300f7c1d696be114265?source=rss",
-    "published": "2026-11-16T01:59:08+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "6bae771feaba9f775f3f157a0461a72a1202ecd3",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「ボスを返して」１２万人がフアン氏復帰を求める請願…「堕落したシリコンバレー」(ハンギョレ新聞)",
-    "summary": "中国の情報機関とのつながりが疑われる女性との不倫関係など、相次ぐスキャンダルを受けて辞任したエヌビディア（NVIDIA）の前最高経営責任者（CEO）のジェンスン・フアン氏の復帰を求める声が、エヌビディ",
-    "link": "https://news.yahoo.co.jp/articles/451cb81978f4559ff4ac1241d22dca6ecc9dbd02?source=rss",
-    "published": "2026-11-15T23:44:51+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "ee29c3ba0da489fe23f50186dae3d1c2789d5977",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「APEC観光」で盛り上がり 中国・深セン(ABEMA TIMES)",
-    "summary": "今週開かれるAPEC首脳会議の開催都市中国・深センでは、米中ロ首脳会談が予定されていることもあり、市民の間で関心が高まっています。【映像】祭りのような盛り上がりをみせる中国・深セン 市内の大通りにはた",
-    "link": "https://news.yahoo.co.jp/articles/8115afe6b47953306a8d83cce44575fb35043e54?source=rss",
-    "published": "2026-11-15T23:21:17+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "be386f0f7568a909b8bcaa3968a31ff666766fa6",
-    "source": "毎日新聞",
-    "title": "神戸のNGOが見たネパールの変化　「雨なき洪水」被災地を歩く",
-    "summary": "",
-    "link": "https://mainichi.jp/articles/20261114/k00/00m/310/068000c",
-    "published": "2026-11-15T23:15:11+00:00",
-    "matched_keywords": [
-      "ネパール"
-    ]
-  },
-  {
-    "id": "128003598ef4b6f45b70c2882d4896602fb063b8",
-    "source": "Yahoo!ニュース 国際",
-    "title": "非核化を消し去る絶好の機会…「第2のヤルタ会談」を狙う金正恩氏(中央日報日本語版)",
-    "summary": "19日に中国・深圳で開かれる米中ロ3カ国首脳会談について、当事国を抜きに、大国がその国の安全保障問題を議論する「第2のヤルタ会談」になりかねないとの指摘が出ている。特に、北朝鮮の核問題を巡り、「コリア",
-    "link": "https://news.yahoo.co.jp/articles/7435873b8003c4dab9bd3ded0ab45b60b2754c61?source=rss",
-    "published": "2026-11-15T23:04:35+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "e7e450587017c495e657defc9ef263f2f7f84b1d",
-    "source": "Yahoo!ニュース 経済",
-    "title": "人型ロボット普及で「修理難民」問題　中国EC大手・京東が修理市場に参入、配達員も技術者に(36Kr Japan)",
-    "summary": "人型ロボット（ヒューマノイド）の販売拡大に伴い、販売後の修理やメンテナンスが新たなビジネスとして注目されている。開拓の余地が大きいこの分野に、中国EC大手の京東集団（JDドットコム）がいち早く乗り出し",
-    "link": "https://news.yahoo.co.jp/articles/b6446debd7ef1434864f3d14453f2c97b14cf875?source=rss",
-    "published": "2026-11-15T23:00:09+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "738e89903d7a1470ec30aff7cf405404bba2fca6",
-    "source": "Yahoo!ニュース 国内",
-    "title": "若くして不慮の事故で亡くなった技能実習生をどうやって国に帰してあげるか？　埋葬方法を巡る日本におけるムスリムの墓地問題。世界ではロンドン市長もニューヨーク市長もムスリム(集英社オンライン)",
-    "summary": "日本でもいま、ムスリムの墓地問題などをめぐり、イスラームとの共生が問われている。異なる宗教や文化をもつ人々と、どうすればともに生きていけるのか。中東学者の内藤正典氏と書籍『マハティール 百年の思想 イ",
-    "link": "https://news.yahoo.co.jp/articles/320052da73e5aefa112f25f2e504aa2db2576057?source=rss",
-    "published": "2026-11-15T22:33:16+00:00",
-    "matched_keywords": [
-      "技能実習"
-    ]
-  },
-  {
-    "id": "a724c275331a73894588ff4060489a30b19cb972",
-    "source": "Yahoo!ニュース 国際",
-    "title": "焦りを募らせる高市首相…米中接近の中、習近平主席との会談は見送りへ(中央日報日本語版)",
-    "summary": "米国、中国、ロシアによる初の3カ国首脳会談を前に、日本政府が緊張している。同盟国である米国が中国やロシアと接近する過程で、日米がともに築いてきた安全保障秩序が揺らぎかねないとの懸念からだ。日本は、米国",
-    "link": "https://news.yahoo.co.jp/articles/e292d27a67a4f5e18054bf9bf5a97b777bb41332?source=rss",
-    "published": "2026-11-15T22:26:20+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "ed253c5fe83011ec551244503d225eb58c25993f",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「APEC観光」市民で盛り上がり　米中ロ首脳会談も予定され警備も強化(テレビ朝日系（ANN）)",
-    "summary": "今週開かれるAPEC首脳会議の開催都市、中国・深センでは米中ロ首脳会談が予定されていることもあり、市民の間で関心が高まっています。 市内の大通りにはたくさんの花が植えられてAPECを盛り上げる看板も設",
-    "link": "https://news.yahoo.co.jp/articles/71e892dc4fbbd119a558e471419c64c6d6f68f3e?source=rss",
-    "published": "2026-11-15T22:24:30+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "65b0074ee5945cf5dfb4589e0ebef92cc8aad307",
-    "source": "Yahoo!ニュース 地域",
-    "title": "Aコープ雄武店内に「Can☆Do」オープン　町内初、技能実習生ら外国人増加で(日本農業新聞)",
-    "summary": "北海道雄武町のAコープ雄武店は3日、店内に100円ショップ「Can☆Do セレクト（キャンドゥ セレクト）」をオープンした。外国人技能実習生を含む地域住民の多様なニーズに応える取り組み。町内唯一の総合",
-    "link": "https://news.yahoo.co.jp/articles/7fc6e0723e4bb7bdea2c90fcbfcdf700790132a0?source=rss",
-    "published": "2026-11-15T22:20:13+00:00",
-    "matched_keywords": [
-      "技能実習"
-    ]
-  },
-  {
-    "id": "bccadb9ca24b3215c000fff6cf8df46e53cdd36a",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ史上初の首脳会談へ…窮地に追い込まれたトランプ氏の「最後の切り札」（1）(中央日報日本語版)",
-    "summary": "11月18～19日に中国広東省深圳で開かれるアジア太平洋経済協力会議（APEC）首脳会議で、ドナルド・トランプ米大統領、習近平中国国家主席、ロシアのウラジーミル・プーチン大統領が一堂に会し、会談する。",
-    "link": "https://news.yahoo.co.jp/articles/44c67b9363f45a50bb9790ff45925261ddca1b2d?source=rss",
-    "published": "2026-11-15T22:11:22+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "340ca53dd06545c110c308aba69d83eddf7d6927",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「中国経済はもうダメです」…3億2000万人に広がる「霊活就業」って何？その衝撃実態(ダイヤモンド・オンライン)",
-    "summary": "中国では、大学の卒業式が「失業式」と呼ばれるほど就職難が深刻だ。しかし、仕事に苦しんでいるのは若者だけではない。北京から来日した40代男性3人が、仕事を尋ねられてそろって口にしたのは「霊活就業」という",
-    "link": "https://news.yahoo.co.jp/articles/f179be9bfff3216f5814a8fc03c31e8b16f72c68?source=rss",
-    "published": "2026-11-15T22:00:34+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "1775f3f93952fb0ce6a01caa8cc986de2aa1b097",
-    "source": "東洋経済オンライン",
-    "title": "｢一緒にラオスに行きませんか｣…\"怪しい誘い\"にのった福岡の中小企業が国連と歩んだ｢途上国支援の軌跡｣ | ライフ | 東洋経済オンライン",
-    "summary": "福岡にある中小企業の技術が､アジアやアフリカの国々の課題を解決しています。いったいどんな技術なのでしょうか。",
-    "link": "https://toyokeizai.net/articles/-/963285?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "published": "2026-11-15T22:00:00+00:00",
-    "matched_keywords": [
-      "ラオス"
     ]
   }
 ]
