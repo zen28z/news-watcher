@@ -1,5 +1,326 @@
 [
   {
+    "id": "0eb1be6d5982412bbc37d6d8098a75102aa86305",
+    "source": "Yahoo!ニュース 地域",
+    "title": "インドネシアのトウガラシ「チャベ」を栽培へ 宮崎大学と宮崎交通が共同研究(宮崎ニュースUMK)",
+    "summary": "こちらはインドネシアのトウガラシ「チャベ」です。この「チャベ」を宮崎で栽培して、宮崎交通で働くインドネシアの技能実習生に食べてもらおうと、宮崎大学と宮崎交通が共同研究することになりました。（河野亜耶記",
+    "link": "https://news.yahoo.co.jp/articles/558fa642231141c13d50487dd04e45124d9c1640?source=rss",
+    "published": "2026-12-04T09:45:02+00:00",
+    "matched_keywords": [
+      "技能実習",
+      "インドネシア"
+    ]
+  },
+  {
+    "id": "0bca7fca494a06eb29ccaaea0a69025ebc6e6abd",
+    "source": "Yahoo!ニュース 国内",
+    "title": "馬喰町駅突き落とし事件　動機解明に「母親の聴取」必要だが...「今の険悪な日中関係を考えると」識者は懸念(J-CASTニュース)",
+    "summary": "東京都中央区のJR馬喰町駅ホームで2026年11月30日、中国籍で日本語学校に通う20歳の男が19歳の女子大学生をホームから線路に突き落とし死亡させた事件。男は「やったのは母親にかまってもらいたかった",
+    "link": "https://news.yahoo.co.jp/articles/6a0250894828285d38a27698d2e62064e0d2effe?source=rss",
+    "published": "2026-12-04T09:45:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "49de844129821d08bf096ea91d5f6800f694d792",
+    "source": "Yahoo!ニュース 国内",
+    "title": "都知事「朝から晩まで抗日映画」　突き落とし事件で(共同通信)",
+    "summary": "東京都中央区のJR馬喰町駅のホームで女性が線路に突き落とされて死亡し、中国籍の男が現行犯逮捕された事件を巡り、小池百合子知事は4日の定例記者会見で「かの国では、朝から晩まで抗日の映画をやっている。小学",
+    "link": "https://news.yahoo.co.jp/articles/bb9ac617f171c9c83d82a3ef583a11aced4a189e?source=rss",
+    "published": "2026-12-04T09:43:43+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "ec68ff834086b0e7f1ec8d733981e0f2a5843860",
+    "source": "毎日新聞",
+    "title": "インドネシア・パプアの暴動、62人が死亡　警察官1900人増派へ",
+    "summary": "",
+    "link": "https://mainichi.jp/articles/20261204/k00/00m/030/285000c",
+    "published": "2026-12-04T09:43:04+00:00",
+    "matched_keywords": [
+      "インドネシア"
+    ]
+  },
+  {
+    "id": "0f42f1b88f4767984868d3188d09e00351e34091",
+    "source": "Yahoo!ニュース スポーツ",
+    "title": "日本と中国は1位通過確定 準決勝進出へ熾烈な2位争い ドイツ、ロシア、台湾の三つ巴 韓国とフランスは直接対決【卓球 混合団体W杯】(テレ東スポーツ)",
+    "summary": "＜2026年11月29日（日）～12月6日（日）ITTF混合団体ワールドカップ＠中国・成都＞【LIVE配信】ITTF混合団体ワールドカップ2026｜11月29日（日）〜12月6日（日）開催！4日、混合",
+    "link": "https://news.yahoo.co.jp/articles/027d5f820fb2d18cbbf2bc2ade12a873a2493b93?source=rss",
+    "published": "2026-12-04T09:39:52+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0910a2564ee7d7f24dd90448125150c2dcf41c9f",
+    "source": "Yahoo!ニュース 国内",
+    "title": "日中改善へ中国への働きかけ重要と岩屋氏(共同通信)",
+    "summary": "自民党の岩屋毅前外相は4日、共同通信加盟社論説研究会の講演で、日中関係改善に向け中国への働きかけが重要と述べた。台湾有事を巡る高市早苗首相の国会答弁を念頭に「最初の原因が日本にあったのは事実だ」とした",
+    "link": "https://news.yahoo.co.jp/articles/99bff5c60003b572c4529abaaafafb356304e7ca?source=rss",
+    "published": "2026-12-04T09:38:40+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "8060d7087caac02202e1c32550e49967ed38aef5",
+    "source": "Yahoo!ニュース スポーツ",
+    "title": "国際陸上競技連盟が電通との契約終了後に商業権を自主管理へ 新会社設立と地域代理店の分業を模索(スポーティングニュース日本版)",
+    "summary": "国際陸上競技連盟（World Athletics）は2026年12月2日、電通との契約が終了する2029年末以降、メディア・商業権を自主管理する方針を明らかにした。中国が「金メダル至上主義」を是正へ…",
+    "link": "https://news.yahoo.co.jp/articles/62e314b9821504903f6c8cbbbd99d199ebb4cbbd?source=rss",
+    "published": "2026-12-04T09:34:40+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "377ca892897685162e70aee09698b79347cdbfb0",
+    "source": "Yahoo!ニュース スポーツ",
+    "title": "日本9戦全勝での決勝トーナメント進出へ！期待のホープ・川上流星が今大会初出場 オーストラリア戦のオーダー発表【卓球 混合団体W杯】(テレ東スポーツ)",
+    "summary": "＜2026年11月29日（日）～12月6日（日）ITTF混合団体ワールドカップ＠中国・成都＞【LIVE配信】ITTF混合団体ワールドカップ2026｜11月29日（日）〜12月6日（日）開催！4日、混合",
+    "link": "https://news.yahoo.co.jp/articles/5699f78209b0ae638274ec7961bc9bdf410ba3e8?source=rss",
+    "published": "2026-12-04T09:31:04+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "42451bc96d58541d263ce12a8cb367ded03685ae",
+    "source": "Yahoo!ニュース 国際",
+    "title": "刑事事件を政治利用するなと説きながら日本政府を非難...中国紙の社説が陥った「自己矛盾」(ニューズウィーク日本版)",
+    "summary": "中国共産党の機関紙「人民日報」傘下の環球時報は12月3日夜、東京のJR馬喰町駅で中国籍の男が女子大学生を線路に突き落として死亡させたとされる事件をめぐり、「日本の右翼が中国大使館で騒動、東京は責任を免",
+    "link": "https://news.yahoo.co.jp/articles/e60b3b6c47565914a84d12e7055ba2bab29102d8?source=rss",
+    "published": "2026-12-04T09:27:59+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "042c542bfb18a1d4c80bb5b6af3da68bd7894b33",
+    "source": "Yahoo!ニュース 国内",
+    "title": "島しょ国会合「威圧反対」　中国念頭、議長総括採択(共同通信)",
+    "summary": "茂木敏充外相は4日（日本時間同日）、訪問先の南太平洋の島国フィジーで、日本と島しょ国・地域による「太平洋・島サミット」閣僚会合に出席した。会合では法の支配に基づく国際秩序や気候変動問題を協議し「力の行",
+    "link": "https://news.yahoo.co.jp/articles/39858c20887af41fc237d66b32b999c3ba39e395?source=rss",
+    "published": "2026-12-04T09:25:09+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "f6f468a94d6e92f0f1f384c262050c5331c685f5",
+    "source": "Yahoo!ニュース 国際",
+    "title": "中国外務省、香港の黄之鋒氏の上訴に「国家安全に危害及ぼす行為への打撃支持」と強調(産経新聞)",
+    "summary": "【北京＝三塚聖平】中国外務省の郭嘉昆報道官は4日の記者会見で、香港国家安全維持法（国安法）違反の罪で禁錮10年の量刑が言い渡された民主活動家、黄之鋒（ジョシュア・ウォン）氏が上訴したことに関し、「中国",
+    "link": "https://news.yahoo.co.jp/articles/de839d41d83bb497ba7c90910be53da56cbada0a?source=rss",
+    "published": "2026-12-04T09:15:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "9bdee27141233a8426bbf2551a343a220c096d0d",
+    "source": "Yahoo!ニュース 国際",
+    "title": "AI搭載ロボットが人間のゴールキーパーに挑む…中国で開催された異色のPK対決、その実力は？(ニューズウィーク日本版)",
+    "summary": "中国湖南省で、AI（人工知能）を搭載したロボットと人間のゴールキーパーによるPK対決が行われた。【映像】人間のゴールキーパーを相手にシュートを放つAI搭載ロボット、その実力は？パキスタンのメディア「P",
+    "link": "https://news.yahoo.co.jp/articles/de328f7a9e42666d30e467a9a5fd58d2313d5642?source=rss",
+    "published": "2026-12-04T08:50:20+00:00",
+    "matched_keywords": [
+      "中国",
+      "パキスタン"
+    ]
+  },
+  {
+    "id": "69138aa0aaa8b31d1b3dd72e1445ab39ca1e2f3c",
+    "source": "Yahoo!ニュース 国際",
+    "title": "金正恩争奪戦でプーチンを上回った習近平…中国による国賓待遇に見る中朝ロの「力関係の変化」(ニューズウィーク日本版)",
+    "summary": "北朝鮮の最高指導者、金正恩を味方につけようと争ってきた中国の習近平国家主席とロシアのプーチン大統領。勝利したのは習近平だった。【動画】中国共産党の中枢・中南海に金正恩夫妻を招き、茶を振る舞う習近平夫妻",
+    "link": "https://news.yahoo.co.jp/articles/c19eef19f154682323221b76821c806550644ad3?source=rss",
+    "published": "2026-12-04T08:40:20+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "d8d4703301217ff54ac2dd014bb3d74122472824",
+    "source": "Yahoo!ニュース 国際",
+    "title": "中国、フアン氏の米公聴会発言巡り「経済貿易問題を政治化することに反対」(産経新聞)",
+    "summary": "【北京＝三塚聖平】中国外務省の郭嘉昆報道官は4日の記者会見で、米エヌビディアのジェンスン・フアン最高経営責任者（CEO）が公聴会で、中国共産党が米国の国家安全保障にリスクをもたらす恐れがあるとの見解を",
+    "link": "https://news.yahoo.co.jp/articles/92c27c307e854081b2bcba9704e7d725ec353eb4?source=rss",
+    "published": "2026-12-04T08:32:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "97de97012feef6c4213d719f15d8cc001ad96e49",
+    "source": "Yahoo!ニュース 国際",
+    "title": "トランプ大統領 “大恐慌時代の大統領”には「なりたくない」エヌビディア・フアンCEOの公聴会中に“長文擁護”を投稿→追及する議員を「怒りと毒舌の源」と猛烈批判(ABEMA TIMES)",
+    "summary": "日本時間12月4日未明、エヌビディアのフアンCEOは中国への半導体流出疑惑をめぐり、アメリカ上院の公聴会で厳しい追及を受けた。その公聴会の真っ最中、トランプ大統領は自身のSNSでエヌビディアへの調査は",
+    "link": "https://news.yahoo.co.jp/articles/221b17385c420c22fdcb74a34b51244714475362?source=rss",
+    "published": "2026-12-04T08:15:34+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "bd7bf36706ba17f82f4e89874b0c95ba6ab37222",
+    "source": "Yahoo!ニュース 国際",
+    "title": "エヌビディア・フアンCEOを“無視”？米上院公聴会後で上院議員に“激詰め”されタジタジのフアン氏「記憶にありません…」→公聴会後に歩み寄るも議員は手で払うしぐさ 中国への半導体流出疑惑めぐり(ABEMA TIMES)",
+    "summary": "日本時間12月4日未明、アメリカ・ワシントンで、中国のスパイと疑われる女性との不倫関係や中国への先端半導体の流出疑惑などをめぐり、エヌビディアのフアンCEOがアメリカ連邦議会上院で証言した。民主党のエ",
+    "link": "https://news.yahoo.co.jp/articles/3f590dad16b9e6e2913e797e38058005a8769a4e?source=rss",
+    "published": "2026-12-04T08:00:35+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "7c5931087d2bc7d810a0655b2d5be44878bab0b7",
+    "source": "朝日新聞",
+    "title": "インターンで来日したのに皿洗い　ベトナム人女性が仲介企業など提訴",
+    "summary": "",
+    "link": "http://www.asahi.com/articles/ASVD3334TVD3PTIL01QM.html?ref=rss",
+    "published": "2026-12-04T08:00:00+00:00",
+    "matched_keywords": [
+      "ベトナム"
+    ]
+  },
+  {
+    "id": "4c8c2f2ff5a0558930eea121bdb8a8da7e7ba71b",
+    "source": "朝日新聞",
+    "title": "インターンで来日したのに皿洗い　ベトナム人女性が仲介企業など提訴",
+    "summary": "",
+    "link": "https://www.asahi.com/articles/ASVD3334TVD3PTIL01QM.html?ref=rss",
+    "published": "2026-12-04T08:00:00+00:00",
+    "matched_keywords": [
+      "ベトナム"
+    ]
+  },
+  {
+    "id": "2a5b5527bea83a3d05f4c7134130c5769fc7fcda",
+    "source": "Yahoo!ニュース IT",
+    "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう(ITmedia NEWS)",
+    "summary": "中国Alibaba Cloudは12月4日（現地時間）、新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。性能は同社の「Qwen3.8-27B」を",
+    "link": "https://news.yahoo.co.jp/articles/adcb41eb6d35861b25d943c2ab592c71e483d0f3?source=rss",
+    "published": "2026-12-04T07:38:02+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0e966bad99019ef3fa1ac208a1316c82938b0435",
+    "source": "Yahoo!ニュース 国際",
+    "title": "パプア暴動、死者62人に　インドネシア、偽情報発端(共同通信)",
+    "summary": "【ジャカルタ共同】インドネシア国家警察は4日、分離独立運動が続くニューギニア島西部パプア地方などで広がった暴動で62人が死亡し、69人が負傷したと発表した。有力紙コンパスは、独立派の抗議デモで多数の犠",
+    "link": "https://news.yahoo.co.jp/articles/ebafa4d5003a5697aaa95326c1888c23d6022a84?source=rss",
+    "published": "2026-12-04T07:01:35+00:00",
+    "matched_keywords": [
+      "インドネシア"
+    ]
+  },
+  {
+    "id": "36add12c6ce030501638bb25d3919fe69fe255dd",
+    "source": "Yahoo!ニュース 国際",
+    "title": "史上初の3首脳会談:中ロペースに乗せられるトランプ氏(nippon.com)",
+    "summary": "筆者:高畑 昭男中国で11月に開かれた史上初の米中ロ3首脳の会談に、世界の目が集まった。中間選挙で大敗したトランプ米大統領が強権的な中国、ロシア首脳と同じ輪の中に入ったことで、自由や民主主義、法の支配",
+    "link": "https://news.yahoo.co.jp/articles/ab908576911cd24800d396e72f6c0b8169d811c7?source=rss",
+    "published": "2026-12-04T07:00:47+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "113a7710018a07ca222d938a6a8389e2f5010aae",
+    "source": "東洋経済オンライン",
+    "title": "馬喰町駅｢19歳女性突き落とし事件｣で厳罰求める声…中国人留学生やホームドアをめぐる議論に潜む\"重大な盲点\" | ライフ | 東洋経済オンライン",
+    "summary": "東京都中央区のJR馬喰町駅で､19歳の大学生女性が無差別に突き落とされ亡くなった事件が波紋を広げています。犯人への怒りや懲罰感情が渦巻く中､メディアやSNSでは移民政策やホームドア設置ばかりが論点に…",
+    "link": "https://toyokeizai.net/articles/-/966748?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published": "2026-12-04T07:00:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "1819f5e206dd2251435318e7c45c169c58e3b041",
+    "source": "GIGAZINE",
+    "title": "NVIDIA製半導体の中国への不正輸出に関する調査をラトニック商務長官らが妨害していたと商務省捜査官が内部告発",
+    "summary": "NVIDIA製半導体が中国に不正に輸出されている問題について、商務省・産業安全保障局(BIS)の捜査官から、調査は行っていたもののハワード・ラトニック商務長官やジェフリー・ケスラー副長官による妨害があったという旨の内部告発が行われています。<p><b><a href=\"https://gigazine.net/news/20261204&#45;lutnick&#45;interfered&#45;nvidia&#45;case/\">続きを読む...</a></b></p>",
+    "link": "https://gigazine.net/news/20261204-lutnick-interfered-nvidia-case/",
+    "published": "2026-12-04T05:50:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "c16503af3a619b73fbe56011d4241ab6b8bf5280",
+    "source": "GIGAZINE",
+    "title": "NVIDIAの顧問弁護士が「アリス・フアンはNVIDIAでの職を求めてきた」と証言",
+    "summary": "NVIDIAのジェンスン・フアンCEOの不倫相手で、中国への違法な半導体輸出に関わった疑いがかけられているアリス・フアン氏について、NVIDIAの法務顧問が新たに「アリス・フアン氏から入社の希望があった」と証言したことが分かりました。<p><b><a href=\"https://gigazine.net/news/20261204&#45;alice&#45;huang&#45;job&#45;hunting&#45;nvidia/\">続きを読む...</a></b></p>",
+    "link": "https://gigazine.net/news/20261204-alice-huang-job-hunting-nvidia/",
+    "published": "2026-12-04T04:00:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "2fbabe2b8b6021840788a858c118c2148c78406d",
+    "source": "GIGAZINE",
+    "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
+    "summary": "中国の大手テクノロジー企業であるAlibabaがAIモデル「Qwen4-35B-A3B」を公開しました。<p><b><a href=\"https://gigazine.net/news/20261204&#45;qwen4&#45;35b&#45;a3b/\">続きを読む...</a></b></p>",
+    "link": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
+    "published": "2026-12-04T03:53:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "5a92e5426b52b8aec2205199820d4f4041cb865b",
+    "source": "ITmedia 総合",
+    "title": "[ITmedia PC USER] DFRobot、Core Ultra 200Vシリーズを採用したエッジ機器向けシングルボードPC",
+    "summary": "アスメックは、中国DFRobot製となる組み込み機器向けシングルボードPC「LattePanda Mu Ultra」の取り扱いを開始した。",
+    "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news077.html",
+    "published": "2026-12-04T03:18:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "d4c3a61d921f50e1341a823ca1378f190b1acc11",
+    "source": "GIGAZINE",
+    "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
+    "summary": "中国の上海に拠点を置くAI開発企業のMiniMaxが2026年12月4日に新型AIモデル「MiniMax-M4」を発表しました。MiniMax-M4は総パラメーター数が2兆7400億に達する巨大なAIモデルで、プログラミングやAIエージェントとしての性能を高めつつ、高価なメモリへの依存を減らすための新たな仕組みが導入されています。<p><b><a href=\"https://gigazine.net/news/20261204&#45;minimax&#45;m4/\">続きを読む...</a></b></p>",
+    "link": "https://gigazine.net/news/20261204-minimax-m4/",
+    "published": "2026-12-04T02:50:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "66d234a2c245521b8e817ed555f60e7f542f878d",
+    "source": "GIGAZINE",
+    "title": "中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も",
+    "summary": "中国でAIを搭載した人型ロボットが介護・育児などの分野に浸透し始めていること受け、中国当局が人型ロボットに対する規制案を提案しました。厳格な倫理規定を求め、人間が感情的に依存しないような規制を求めるものです。<p><b><a href=\"https://gigazine.net/news/20261204&#45;china&#45;humanoid&#45;robot&#45;kill&#45;switch/\">続きを読む...</a></b></p>",
+    "link": "https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/",
+    "published": "2026-12-04T02:33:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "149ac1a391bd090049738f0cf746008810a161b3",
+    "source": "朝日新聞",
+    "title": "エヌビディアのフアン氏「中国に密輸あった」　公聴会で迂回輸出証言",
+    "summary": "",
+    "link": "https://www.asahi.com/articles/ASVD36WRKVD3UHBI005M.html?ref=rss",
+    "published": "2026-12-03T21:07:43+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
     "id": "34d1b9e7961d3b37ee0094a2cacab8fa6149f4be",
     "source": "Yahoo!ニュース 地域",
     "title": "12月9日ごろから10年に1度の極端な気温　北海道オホーツク海側は「かなりの低温」　近畿など関東甲信から西は「かなりの高温」　気象庁が「早期天候情報」発表(MBSニュース)",
@@ -7611,800 +7932,6 @@
     "matched_keywords": [
       "中国",
       "インドネシア"
-    ]
-  },
-  {
-    "id": "2826ede7b6027f147e44e873a4ad245a777bd6af",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国・上海で日本人1人死亡 別の日本人を拘束 在上海総領事館が面会など実施(テレビ朝日系（ANN）)",
-    "summary": "中国・上海市内で18日、日本人1人が死亡する事件が起き、別の日本人1人が中国当局に拘束されました。 上海の日本総領事館によりますと、18日、日本人が別の日本人を死亡させたとして中国当局に拘束されたとい",
-    "link": "https://news.yahoo.co.jp/articles/20d775df85771656d318d5471fec7e815825a4f3?source=rss",
-    "published": "2026-11-20T09:48:40+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "4b6710fbf811b33e2351f6953dba789fab8a06f6",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国外務省「速やかに是正を」台湾問題巡り日本けん制　両国間の溝の深さ浮き彫りに(テレビ朝日系（ANN）)",
-    "summary": "APEC首脳会議期間中に日中首脳会談が実現せず、両国間の溝の深さが浮き彫りとなる中、中国外務省の報道官は、「日本の喫緊の課題は、台湾問題をめぐる誤った言動を是正することだ」と述べ、日本を牽制しました。",
-    "link": "https://news.yahoo.co.jp/articles/0a99b7f6b33e51d503f1872248c269013cb7f36c?source=rss",
-    "published": "2026-11-20T09:45:27+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "701a09b8369ab8090796a1d6054c10ec04885489",
-    "source": "Yahoo!ニュース 国際",
-    "title": "習氏が豪州やASEAN首脳と個別に会談　前日の米中露会談への「祝意」も受ける(産経新聞)",
-    "summary": "【深圳＝三塚聖平】中国の習近平国家主席は20日、アジア太平洋経済協力会議（APEC）首脳会議に出席するため訪中したオーストラリアや東南アジア諸国連合（ASEAN）諸国の首脳と広東省深圳で相次ぎ会談した",
-    "link": "https://news.yahoo.co.jp/articles/bf213b3e9b366690847ca2f6c0bbd26722742d04?source=rss",
-    "published": "2026-11-20T09:42:16+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "853ecea0b90b8e477ac74749f379c450f4717917",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国外務省が「誤った言動の是正」を改めて要求　高市首相の立場表明を受け(産経新聞)",
-    "summary": "【深圳＝三塚聖平】中国外務省の郭嘉昆報道官は20日の記者会見で、高市早苗首相が台湾に対する立場について1972年の日中共同声明から変更がないと述べたことに対し、「日本側にとって現在差し迫っているのは、",
-    "link": "https://news.yahoo.co.jp/articles/1078cd7ed34daed0e805d922e679772560ebfcb4?source=rss",
-    "published": "2026-11-20T09:27:33+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "89788ea49f23adef616df2d6d46de31255c98609",
-    "source": "朝日新聞",
-    "title": "中国「態度だけでなく、行動を」　台湾めぐる高市首相の立場表明に",
-    "summary": "",
-    "link": "http://www.asahi.com/articles/ASVCN2RK5VCNUHBI010M.html?ref=rss",
-    "published": "2026-11-20T09:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "6e4f68e74a1d8ab7eb41ddb42155b82b6a3ebdcf",
-    "source": "朝日新聞",
-    "title": "中国「態度だけでなく、行動を」　台湾めぐる高市首相の立場表明に",
-    "summary": "",
-    "link": "https://www.asahi.com/articles/ASVCN2RK5VCNUHBI010M.html?ref=rss",
-    "published": "2026-11-20T09:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "ede381ab52c6ca0a0eb70d983ad14ef8b7d39f60",
-    "source": "Yahoo!ニュース 国際",
-    "title": "ICJ判決は問題を複雑化と中国(共同通信)",
-    "summary": "【北京共同】中国外務省の報道官は20日、ミャンマーの少数民族ロヒンギャ迫害をジェノサイド（集団殺害）とした国際司法裁判所（ICJ）の判決について「問題を複雑化させないようにするべきだ」と述べた。",
-    "link": "https://news.yahoo.co.jp/articles/0262bf5657308f71ecfcfe11ffdb5cbcb5fed3e6?source=rss",
-    "published": "2026-11-20T08:34:09+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "df5fc905bcbd26a80fe9d66b633be396abc52500",
-    "source": "Yahoo!ニュース 国際",
-    "title": "ネパールで日本人35人拘束　リゾートホテル貸し切り特殊詐欺か 　 ”警察署セット” も(テレビ朝日系（ANN）)",
-    "summary": "ネパールの首都カトマンズの近郊のリゾートホテルで特殊詐欺に関与していたとみられる日本人35人が拘束されました。ネパールでの日本人の大規模摘発は異例です。ネパール警察は18日、カブレパランチョーク郡のリ",
-    "link": "https://news.yahoo.co.jp/articles/fd5f7a39283a013c8a6687ffd62753c92f199700?source=rss",
-    "published": "2026-11-20T08:28:52+00:00",
-    "matched_keywords": [
-      "ネパール"
-    ]
-  },
-  {
-    "id": "3c4ae9e81d8216c9d5f22cc4b17a0f77f74140f0",
-    "source": "Yahoo!ニュース スポーツ",
-    "title": "伊藤あおい 第1シードに屈し4強ならず、ストレート負けで準々決勝敗退＜女子テニス＞(tennis365.net)",
-    "summary": "女子テニスのNSWオープン（オーストラリア/シドニー、ハード、ITF）は20日、シングルス準々決勝が行われ、世界ランク292位の伊藤あおいは第1シードのザン・シュアイ（中国）に3-6, 1-6のストレ",
-    "link": "https://news.yahoo.co.jp/articles/67f7888356a23200d38e0b0dc7526ecb5f406806?source=rss",
-    "published": "2026-11-20T08:21:33+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "d1d23d64abd008129ac1f738dada5b0b458c9596",
-    "source": "Yahoo!ニュース 地域",
-    "title": "実弾を発射できる拳銃を3Dプリンターで自作か　実弾を発射できる玩具銃も所持していた疑い　中国の通販サイトで購入か　24歳の男逮捕(テレビ静岡NEWS)",
-    "summary": "自分で作ったとみられる拳銃2丁と通販サイトで買ったとみられる拳銃1丁を自宅で所持していたとして、静岡市駿河区に住む24歳の男が銃刀法違反の疑いで再逮捕されました。男は拳銃を輸入した疑いで2026年10",
-    "link": "https://news.yahoo.co.jp/articles/a9a58046a4e559a7c0da985dd6f8164c3660a56a?source=rss",
-    "published": "2026-11-20T08:15:01+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "d09499a239bb8725b25ebdf28922e1ac3673d346",
-    "source": "Yahoo!ニュース エンタメ",
-    "title": "『VIVANT』“中国への忖度”で改変報道に落胆と懸念の声「作り手が本来描きたかった物語を見たい」(文春オンライン)",
-    "summary": "TBS系ドラマ『VIVANT』シーズン2の最終回（11月8日放送）の内容が、中国側からの抗議などを受け、一部改変されていたことが、「 週刊文春 」の取材でわかった。Yahoo!ニュースのコメント欄（ヤ",
-    "link": "https://news.yahoo.co.jp/articles/e7121e2669d095ddc338224747d0a56bcda27405?source=rss",
-    "published": "2026-11-20T08:12:16+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "f69a2ed278fd8ab0e55f574e43f7529939b04cb2",
-    "source": "Yahoo!ニュース 国際",
-    "title": "巨大ショベルカーで政府施設を次々破壊！ 47歳男が突然の暴挙…中国で撮影された衝撃の光景(ニューズウィーク日本版)",
-    "summary": "巨大な油圧ショベルが政府施設の入口に接近。長いアームを振り下ろすと、建物の外壁や看板が次々と崩れ落ちていく。【映像】巨大ショベルカーで政府施設を次々破壊…建物の入口や外壁が崩れ落ちる衝撃の瞬間まるで解",
-    "link": "https://news.yahoo.co.jp/articles/33437d6d21acc214f8d001a6bbb0bb21ab9fc96f?source=rss",
-    "published": "2026-11-20T08:02:07+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "0cca0c572c13092e198429d569a53a862e39fc3e",
-    "source": "Yahoo!ニュース 経済",
-    "title": "高市首相の「外交敗北」が露呈した米中ロ首脳会談、3大国が世界秩序を仕切る「新ヤルタ体制」に日本はどう立ち向かうのか(東洋経済オンライン)",
-    "summary": "中国・深圳のAPEC(アジア太平洋経済協力会議)の場で開かれたアメリカ、中国、ロシアの首脳会談は、この3大国が世界秩序を主導しようという意志を示す場となった。冷戦後の世界をリードした民主主義陣営にとっ",
-    "link": "https://news.yahoo.co.jp/articles/a7d10bc49b125f4c42dfeeb9505bf851475ea50d?source=rss",
-    "published": "2026-11-20T08:00:38+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "77b0618ec2e594fff3b6e49d87d6b3d5c90bd893",
-    "source": "Yahoo!ニュース 国内",
-    "title": "米中ロ首脳会談　リーダーの本音は「会うだけで十分」?　日本への影響を専門家3人が読み解いた「日本軽視が加速?」「アメリカ頼りから脱却」(MBSニュース)",
-    "summary": "中国・深圳で開かれたAPECにあわせて米中ロ3か国の首脳が顔をそろえた前例のない首脳会談が注目を集めました。挙げられたテーマは核軍縮ですが果たして、それぞれの首脳の本音は別のところにあるようです。アメ",
-    "link": "https://news.yahoo.co.jp/articles/2e328e7f3e5b7f4f7832b095460a4653f8078e57?source=rss",
-    "published": "2026-11-20T08:00:34+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "5978e22eab6e9c5e81643cad6eb97ef6f96c5b89",
-    "source": "Yahoo!ニュース 国内",
-    "title": "「活発な意見交換をした」高市首相が成果を協調も「あれて手応え？」“相手にされない姿”を見た国民の不安(週刊女性PRIME)",
-    "summary": "中国からの“お出迎え待遇差”が話題になっている『APEC首脳会議』。同会議は11月18日から19日にかけて行われたが、会議を終えた19日、高市早苗首相は記者会見に応じた。【写真】国民が見て不安になった",
-    "link": "https://news.yahoo.co.jp/articles/7906145735f5f2e3c6bf67de5331ee3bef832024?source=rss",
-    "published": "2026-11-20T08:00:34+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "17c0eb37c3d8d9bfd76c44b9f2aba41a179195d3",
-    "source": "毎日新聞",
-    "title": "トランプ政権,習近平の中国,ウクライナ侵攻:戦争中に「平和宣言」出す不遜　4項目に透ける米中露の身勝手",
-    "summary": "",
-    "link": "https://mainichi.jp/articles/20261120/k00/00m/030/231000c",
-    "published": "2026-11-20T08:00:20+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "c97c7842356970b1a8e00f891e7c5db835cc6f1a",
-    "source": "Yahoo!ニュース 国内",
-    "title": "「冷遇超えて侮辱」高市首相への中国の対応を韓国メディア続々報道　「呆気にとられる光景」と評したシーン(J-CASTニュース)",
-    "summary": "中国・深圳で開かれたアジア太平洋経済協力会議（APEC）首脳会議に出席するため現地入りした高市早苗首相が政府専用機から降りる際、機体とタラップの間の大きな段差を乗り越えるようにして降機した場面が、韓国",
-    "link": "https://news.yahoo.co.jp/articles/54af1c4014670729f42c17149fd4e4872bdba9e7?source=rss",
-    "published": "2026-11-20T08:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "bb1ac6d0163003369b495759b45678bf8d5e6504",
-    "source": "Yahoo!ニュース 国際",
-    "title": "政治的緊張高まるバングラデシュ　元暫定指導者ユヌス氏帰国を控え(AP通信)",
-    "summary": "パルガンジ、バングラデシュ、11月20日 (AP) ー バングラデシュの暫定指導者を務めたノーベル平和賞受賞者のムハマド・ユヌス氏の先祖代々の邸宅で深夜に発生した火災について、警察は何者かが意図的に火",
-    "link": "https://news.yahoo.co.jp/articles/907bc8ba166e78f15f2d4bab331226cbc6220139?source=rss",
-    "published": "2026-11-20T07:50:31+00:00",
-    "matched_keywords": [
-      "バングラデシュ"
-    ]
-  },
-  {
-    "id": "f03a25da297b61d34fe9eb74b8b24768d2f15670",
-    "source": "Yahoo!ニュース 国際",
-    "title": "ミャンマーに対し集団殺害認定　国際司法裁判所が画期的な判決(AP通信)",
-    "summary": "コックスバザール、バングラデシュ、11月20日 (AP) ー オランダ・ハーグの国際司法裁判所（ICJ）は19日、ミャンマーが2017年の過酷な軍事作戦で少数派ロヒンギャに対するジェノサイド（集団殺害",
-    "link": "https://news.yahoo.co.jp/articles/a7bff34eab570070f13624a41eb9dcab2b557684?source=rss",
-    "published": "2026-11-20T07:47:16+00:00",
-    "matched_keywords": [
-      "バングラデシュ"
-    ]
-  },
-  {
-    "id": "25463ae48073541d6b615f6d321d7fd62c39491b",
-    "source": "ハフポスト日本版",
-    "title": "JR新大阪駅の『海南鶏飯』が駅弁の概念を超えていた⇒「中身が想像のはるか上」「ガチで美味しかった」と共感が続々",
-    "summary": "<div class=\"content-list-component text\"><p> “駅弁の概念を超えた駅弁”がXで話題です。</p><p>【画像】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6affbb1be4b03f9a657c70c5\" rel=\"noopener noreferrer\" target=\"_blank\">これは食べたい…！ミシュラン1つ星店の駅弁</a></p><p>「新大阪駅で買った『海南鶏飯』が、駅弁の概念を壊すくらいおいしかった…」とつづり、漫画家・イラストレーターの「まずりん🍥（@muzzlin）」さんが2枚の写真で紹介。</p><p>1枚目には、『創業二十年 大阪 北新地 空心 伽藍堂　海南鶏飯』と書かれた駅弁のパッケージが写っています。2枚目は弁当の中身です。長粒米に鶏肉、チャーシュー、青菜、ソース、ザーサイが載っています。</p><p>投稿者は「ジャスミンライスに噛むほどに旨みがにじみ出るチャーシュー、ネギソースとの相性が抜群の骨つき鶏、合間のザーサイ、彩りの青梗菜。完璧な組み合わせ…完璧すぎる…明日も食べたいよォ」と“味レポ”。</p><p>グルメな駅弁に「これは駅弁で最強！！」「中身想像をはるかに超えていた」「ガチで美味しかった」などと反響が広がりました。</p><p>投稿者は「このお弁当Xで見た気がする…と思ったのと、箱の丸みが可愛かったので」選んだそう。Xの反響には、「実際に購入した人が『すごい…』とリプライしてたので、良かったな」と思ったそうです。</p><p>この『海南鶏飯』は、<a href=\"https://guide.michelin.com/jp/ja/osaka-region/osaka/restaurant/kushingarando\" rel=\"noopener noreferrer\" target=\"_blank\">ミシュランガイド1つ星店の</a>創作中国料理店『<a href=\"https://www.kuushin.com/\" rel=\"noopener noreferrer\" target=\"_blank\">空心 伽藍堂（くうしんがらんどう）</a>』のもの。JR新大阪駅・新幹線南改札口内の『<a href=\"https://www.jr-plus.co.jp/news/2024/08/000183/\" rel=\"noopener noreferrer\" target=\"_blank\">DELiCA STATiON新大阪南</a>』で販売しており、<a href=\"https://www.jr-plus.co.jp/news/2024/08/000183/\" rel=\"noopener noreferrer\" target=\"_blank\">毎日12時頃入荷予定</a>です。</p><p>『<a href=\"https://www.kuushin.com/\" rel=\"noopener noreferrer\" target=\"_blank\">空心 伽藍堂</a>』オーナーシェフの大澤さんいわく、レモングラスで香りづけしたジャスミン米と本店と同じチャーシューを使っており、台湾の駅弁をイメージしているそうです。</p><p>【あわせて読みたい】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6af57744e4b01d00edabd9f6\" rel=\"noopener noreferrer\" target=\"_blank\">印刷工場の“調色のプロ”が水彩画を描いたら…⇒鮮烈な色彩に「色だけで季節も時間帯もわかる」「目を奪われる」</a></p></div><!-- start relEntries --><div class=\"related-entries related-entries--thumbs related-entries--recirc yr-related-entries\"><h3 class=\"related-entries__head\">Related...</h3><ul class=\"related-entries__list\"><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6affbb1be4b03f9a657c70c5\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6affbfe6150000c8d413c33c.jpg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6affbb1be4b03f9a657c70c5\">【画像】JR新大阪駅の『海南鶏飯』が駅弁の概念を超えていた⇒「中身が想像のはるか上」「ガチで美味しかった」と共感が続々</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa83dfe4b0b6f4a957c823\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6afa84e91800003e9094c2a0.jpg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa83dfe4b0b6f4a957c823\">美味しい“北海道産のおやつ”を食べていたら⇒パッケージの表示に「嘘だと言ってくれ」</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af574e4e4b09e0b5c550a8a\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6af5762b15000023dc13b6df.jpg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af574e4e4b09e0b5c550a8a\">炊く前の“海藻ご飯”がホラーすぎた⇒「心霊写真みたいwww」「『リング』の貞子そっくり」と戦慄の声</a></li></ul></div><!-- end relEntries --><p><a href=\"https://www.huffingtonpost.jp/entry/story_jp_6affbb19e4b0db044548f126\">...クリックして全文を読む</a></p>",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6affbb19e4b0db044548f126",
-    "published": "2026-11-20T07:46:48+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "5bb8da2139f5d144a08e49e6fff0552c6416e44e",
-    "source": "Yahoo!ニュース 国際",
-    "title": "バングラ前首相、日本の支援訴え　インド亡命、「年内に帰国を」(共同通信)",
-    "summary": "2024年の政変でインドに亡命したバングラデシュのハシナ前首相（79）が20日、東京都内の記者会見にオンラインで参加した。ハシナ氏は今月バングラデシュ政府から旅券の発給を拒否されたばかりだが「できるこ",
-    "link": "https://news.yahoo.co.jp/articles/a20e87c61cbdf27d35c90d6988a48c3f145807a1?source=rss",
-    "published": "2026-11-20T07:45:59+00:00",
-    "matched_keywords": [
-      "バングラデシュ"
-    ]
-  },
-  {
-    "id": "686efa35de1cb9f67ad33a582631f846aa5c79cd",
-    "source": "ハフポスト日本版",
-    "title": "目隠し鬼で遊んでいた8歳少女、約8メートル下に転落。命を救ったのはブドウ畑？（トルコ）",
-    "summary": "<div class=\"content-list-component text\"><p>トルコ北部の地域で11月16日、友人と「目隠し鬼」をしていた8歳の少女が、高さ約8メートルの擁壁から転落する事故が起きました。転落の瞬間を捉えた防犯カメラ映像がSNSで拡散されています。</p><p>【画像】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6affb4c0e4b0db044548eff1\">フードを被ったまま柵に近づいて...危険すぎる鬼ごっこ</a></p><p><a href=\"https://en.haberler.com/she-fell-from-8-meters-while-playing-blind-man-s-2338214/\" rel=\"noopener noreferrer\" target=\"_blank\">Haberler</a>によると、現場はテペキョイ・ゲンチリク・シテシ地区。少女は3人の友人と遊んでいた際、目隠しをしたまま鉄製の柵に衝突。バランスを崩し、壁の向こう側へ落ちました。</p><p>映像には、パーカーのフードを前後逆向きに被った少女が柵を越えて頭から転落し、友人らが驚いて壁際へ駆け寄る様子が映っています。</p><p><a href=\"https://www.kps-tv.com/en/news/detail/11284\" rel=\"noopener noreferrer\" target=\"_blank\">KPS99 TV</a>によると、壁の下にはブドウ畑があり、少女はブドウ棚の上に落ちてから、地面に衝突しました。<a href=\"https://sundayguardianlive.com/trending/watch-video-child-falls-headfirst-from-an-8-metre-wall-in-turkey-you-wont-believe-what-broke-the-fall-323535/amp/\" rel=\"noopener noreferrer\" target=\"_blank\">The Sunday Guardian</a>は、ブドウのつるなどがクッションとなり、衝撃を和らげた可能性があると伝えています。</p><p>Haberlerによると、少女は救急隊から応急処置を受けて病院に搬送され、その後の容体は良好でした。</p><p>【あわせて読む】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6afd49bae4b02da00c0372c4\">「逃げて！」巨大な岩が車を直撃、リアガラス粉々に。AIと疑われるような衝撃映像、中国で間一髪の事故</a></p><div></div></div><!-- start relEntries --><div class=\"related-entries related-entries--thumbs related-entries--recirc yr-related-entries\"><h3 class=\"related-entries__head\">Related...</h3><ul class=\"related-entries__list\"><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6affb4c0e4b0db044548eff1\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6affb4c9150000cad113c334.jpeg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6affb4c0e4b0db044548eff1\">【動画】目隠し鬼で遊んでいた8歳少女、約8メートル下に転落。命を救ったのはブドウ畑？</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af5ba24e4b0653429057be5\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6af6c4b3180000665e94c070.jpeg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af5ba24e4b0653429057be5\">アラスカ上空で“巨大クラゲ”のような飛行物体を目撃⇒米軍基地付近を浮遊、専門家が指摘した正体とは</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af5c579e4b06534290580d4\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6af5c7f01800000f4694bdb5.jpeg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af5c579e4b06534290580d4\">電動自転車のバッテリーが突然爆発⇒住宅全焼に至った“戦慄の映像”に「まるで爆弾みたいでした」（米）</a></li></ul></div><!-- end relEntries --><p><a href=\"https://www.huffingtonpost.jp/entry/story_jp_6affb224e4b0976dc4a293cb\">...クリックして全文を読む</a></p>",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6affb224e4b0976dc4a293cb",
-    "published": "2026-11-20T07:35:35+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "48fb2e1d1becab2ccec55491de832e9264d5ac4c",
-    "source": "Yahoo!ニュース 国際",
-    "title": "李大統領　朝鮮半島の懸案「われわれが主導」＝米中ロ首脳会談受け(聯合ニュース)",
-    "summary": "【ソウル聯合ニュース】中国・深圳で19日に開かれた米中ロ首脳会談で朝鮮半島情勢が取り上げられたことに関連し、韓国の李在明（イ・ジェミョン）大統領は20日の首席補佐官会議で、「朝鮮半島を巡る主な懸案を、",
-    "link": "https://news.yahoo.co.jp/articles/cfa5e45a4399c411638ea42b98bd9d40149a405a?source=rss",
-    "published": "2026-11-20T07:32:44+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "8c6f92e50a41f3312501c56bec0582b9b3a263c5",
-    "source": "毎日新聞",
-    "title": "他国首脳は高官、高市首相は…「冷遇」波紋、中国に説明求める声",
-    "summary": "",
-    "link": "https://mainichi.jp/articles/20261120/k00/00m/030/217000c",
-    "published": "2026-11-20T07:30:10+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "91ecaf0a5d1bd1076ccf550be7cdd16f2d2fde41",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ3首脳は会談で何を得たのか、BBC各国特派員の意見(BBC News)",
-    "summary": "アメリカのドナルド・トランプ大統領、中国の習近平国家主席、ロシアのウラジーミル・プーチン大統領は19日、歴史的な3カ国首脳会談の後、「平和宣言」を発表した。だが、中国・深圳で開かれた90分にわたるこの",
-    "link": "https://news.yahoo.co.jp/articles/686e0984aee510b4650884755df1a9bd4e6acf8a?source=rss",
-    "published": "2026-11-20T07:28:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b3c24a6961e2a947161a2ea6b45b6016fde7814f",
-    "source": "Yahoo!ニュース トピックス",
-    "title": "首相が中国到着時 タラップに段差",
-    "summary": "",
-    "link": "https://news.yahoo.co.jp/pickup/6603300?source=rss",
-    "published": "2026-11-20T07:25:56+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "0f3f5d20a820c0c9ea218f2c0f7132e1e23425d5",
-    "source": "Yahoo!ニュース 国内",
-    "title": "トランプ大統領は中国・ロシア寄り...米中ロ会談でハシゴ外された高市外交は「蚊帳の外」(J-CASTニュース)",
-    "summary": "米中ロ首脳会談はそれぞれが『自国第一』の主張をして、「この3国で世界を主導していこう」と合意したという。他国への影響は小さくない。【画像】日本が蚊帳の外に置かれる構図に…高市政権の掲げる「世界の真ん中",
-    "link": "https://news.yahoo.co.jp/articles/38ff15ec239b2a32a4fd90047c602f2231de6a67?source=rss",
-    "published": "2026-11-20T07:15:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "4ce193a6f82418d208d22c53ae9c4edb841446f3",
-    "source": "Yahoo!ニュース 国際",
-    "title": "習氏、14カ国首脳と会談　APEC開催の深センで(共同通信)",
-    "summary": "【深セン共同】中国の習近平国家主席は20日までに、広東省深センで開催したアジア太平洋経済協力会議（APEC）首脳会議に合わせ、トランプ米大統領やロシアのプーチン大統領を含め、21の参加国・地域のうち1",
-    "link": "https://news.yahoo.co.jp/articles/019421bc0d7410d1706068f99275096f758a3ca3?source=rss",
-    "published": "2026-11-20T07:07:05+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "2000454cde3648b20efece42895fc1e35949c425",
-    "source": "Yahoo!ニュース 国際",
-    "title": "【コラム】中国製造業が世界秩序を変える（2）(中央日報日本語版)",
-    "summary": "一国の産業競争力の低下は工場の中だけで終わるものではない。雇用と税収が減少し、福祉や教育に充てる財政的余力が縮小するほか、地域間格差や移民・分配をめぐる対立を増幅させる。欧州で広がっている抗議活動や極",
-    "link": "https://news.yahoo.co.jp/articles/f81f71a9125dda9f5f88c1edc9929a8be4927e04?source=rss",
-    "published": "2026-11-20T06:31:15+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "1142fab9c746c86f9851c6c25b98a1e61bf3fa1e",
-    "source": "Yahoo!ニュース 国際",
-    "title": "【コラム】中国製造業が世界秩序を変える（1）(中央日報日本語版)",
-    "summary": "カール・マルクスは経済が政治の土台を形成すると言った。今日の世界の変化を見ていると、170年以上も前の彼の洞察を考えさせられる。21世紀に入って国際秩序を根本から揺るがしているのはトランプでも米国の一",
-    "link": "https://news.yahoo.co.jp/articles/b8b65b741ab6ae0a4e7121107dc33f189f43f76c?source=rss",
-    "published": "2026-11-20T06:31:11+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "7e82b60702ef1f472a5387709a743e65912dee7f",
-    "source": "Yahoo!ニュース 国際",
-    "title": "李在明大統領支持率40％…次期総選挙で「与党多数」37％、「野党多数」47％　【韓国ギャラップ調査】(朝鮮日報日本語版)",
-    "summary": "李在明（イ・ジェミョン）大統領の国政支持率が小幅ながら上昇したという調査結果が20日、発表された。【写真】韓国大統領夫妻、中国・深センに到着…中国歓迎団120人が花束を手に「ぴょんぴょん」",
-    "link": "https://news.yahoo.co.jp/articles/797c6503e2be158350b373f9747d515207c47166?source=rss",
-    "published": "2026-11-20T06:25:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "8ddd44395bfd1b820c6a64feecf228812121e6cc",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ首脳会談　中国紙「国際関係史の節目」　台湾問題めぐる意義も強調(テレビ朝日系（ANN）)",
-    "summary": "史上初となった米中ロ首脳会談について、中国共産党系の機関紙は「国際関係史における重要な節目だ」と成果をアピールし、台湾問題を巡っても意義を強調しています。 中国共産党系の機関紙「環球時報」は、今回の米",
-    "link": "https://news.yahoo.co.jp/articles/f2bc6b8f8055d9152d7bd212ad66dbd0fa5141ba?source=rss",
-    "published": "2026-11-20T06:15:44+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "bfc5e71207d325dfd7e998870d21aa5c9b6dccfc",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ首脳会談　中国紙「国際関係史の節目」台湾問題めぐる意義も強調(テレビ朝日系（ANN）)",
-    "summary": "史上初となった米中ロ首脳会談について中国共産党系の機関紙は、「国際関係史における重要な節目だ」と成果をアピールし、台湾問題をめぐっても意義を強調しています。【尾崎圭朗記者】「中国の新聞各紙です。このよ",
-    "link": "https://news.yahoo.co.jp/articles/9fc61a926ca50642fe7102d044c55e37b09c1eb9?source=rss",
-    "published": "2026-11-20T06:14:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "f40c7452ac9153f21012011f333d55b49161cab1",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ首脳会談　トランプ氏「歴史的だった」　核軍縮の合意実現は“容易ではない”(テレビ朝日系（ANN）)",
-    "summary": "アメリカのトランプ大統領は史上初の米中ロ首脳会談を終えて中国から帰国し、「歴史的だった」と述べました。 トランプ大統領は19日、ホワイトハウスで記者団に中国訪問についての成果を問われ、「とても歴史的だ",
-    "link": "https://news.yahoo.co.jp/articles/deb85d0da35d257032ec07791e5337827d430a20?source=rss",
-    "published": "2026-11-20T06:12:45+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "d621faec3889691d5ef78f1a2e91d9f4b948f9bf",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ首脳会談　トランプ大統領「歴史的だった」10点中12点と自画自賛　一方で核軍縮の合意実現は”容易ではない”(テレビ朝日系（ANN）)",
-    "summary": "アメリカのトランプ大統領は、史上初の米中ロ首脳会談を終えて中国から帰国し、「歴史的だった」と述べました。トランプ大統領は19日、ホワイトハウスで記者団に中国訪問についての成果を問われ「とても歴史的だっ",
-    "link": "https://news.yahoo.co.jp/articles/93b3016b28409b4e4044ec406c20d0bc4ddfea73?source=rss",
-    "published": "2026-11-20T06:03:45+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "99157282b3af04dda5afb422f27dcf052efe48c1",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「欧州抜きで欧州安保の議論はできない」…米中ロ首脳会談の日にドイツに集結した20カ国(中央日報日本語版)",
-    "summary": "米国・中国・ロシアの首脳が中国・深圳で会談する19日（現地時間）、欧州首脳は別途、ドイツ・ベルリンに集まる。ドイツのドイチェ・ヴェレ（DW）などによると、この日ベルリンで開かれるウクライナ支援のための",
-    "link": "https://news.yahoo.co.jp/articles/ea95a0564f8261c994e12bb17ebf864ed09a9c8d?source=rss",
-    "published": "2026-11-20T06:00:18+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "cecffea653399d03540b748e5ff157bfc7d1eb67",
-    "source": "東洋経済オンライン",
-    "title": "中国\"冷遇\"に垣間見えた習近平の｢ツンデレ｣は何を意味するのか？ 台湾有事発言から1年経過で試される高市首相の\"度量\" | 政治・経済・投資 | 東洋経済オンライン",
-    "summary": "中国･深圳でAPEC首脳会議に臨んだ高市首相。空港などでの冷遇ぶりがセンセーショナルに報道されましたが､一方で中国側には微妙な態度の変化も見られました。関係改善の糸口は見つかるのか､高市首相の決断が…",
-    "link": "https://toyokeizai.net/articles/-/965477?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "published": "2026-11-20T06:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "8d427098f0a8cefe14f2727e6f5711b75742d2c5",
-    "source": "ハフポスト日本版",
-    "title": "田中卓志、“冬の到来を告げる渡り野鳥”の撮影に成功⇨鮮やかな橙色に「綺麗な色」「貴重な映像」の声",
-    "summary": "<div class=\"content-list-component text\"><p>お笑いコンビ・アンガールズの田中卓志さんが11月19日、ジョウビタキを撮影した動画をInstagramで公開し、反響を呼んでいます。</p><p>【画像】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6affcedfe4b0976dc4a2a978\" rel=\"noopener noreferrer\" target=\"_blank\">冬を感じる？田中さんが撮影に成功したジョウビタキ</a></p><p>田中さんは「ジョウビタキが居ました！ この時期から3月頃まで観れる野鳥です！」とつづり、動画を投稿。腹がオレンジ色のジョウビタキが電線にとまった後、飛び立つ様子が映っています。</p><p>また、「ロシア極東や中国北部で繁殖した後、日本で越冬しにきてます！」とも説明しました。</p><p>投稿を見たファンからは「野鳥を撮れるなんてすごい‼」「綺麗な色ですね。貴重な映像」「冬は近いな〜と感じます」の声が寄せられています。</p><p>環境省の<a href=\"https://www.env.go.jp/garden/kokyogaien/news/2015/11/post_111.html\" rel=\"noopener noreferrer\" target=\"_blank\">公式サイト</a>によると、ジョウビタキは、木枯らしが吹く晩秋に日本各地へ渡ってくることから「冬の到来を告げる渡り鳥」として知られています。</p><p>オスはメスよりも翼の白い模様が大きく、腹の橙色も鮮やかで、見分けるポイントになっているようです。鳴き声は「ヒーッ、ヒーッ」「キッキッ」「カッカッ」で、高いところにとまることが多いといいます。</p><p> 【あわせて読みたい】<a href=\"https://www.huffingtonpost.jp/%E9%AB%98%E6%A9%8B%E5%85%8B%E5%85%B8%E3%80%81%E6%84%9B%E8%BB%8A%E3%81%AE%E7%99%BD%E3%81%84%E3%83%99%E3%83%B3%E3%83%84%E3%82%92%E2%80%9C%E5%86%AC%E4%BB%95%E6%A7%98%E2%80%9D%E3%81%AB%E2%87%922m15cm%E3%81%AE%E6%9D%BF%E3%82%82%E5%8F%8E%E3%81%BE%E3%82%8B%E3%83%AB%E3%83%BC%E3%83%95%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E8%A3%85%E7%9D%80%E3%81%A7%E3%80%8C%E8%8D%B7%E7%89%A9%E3%82%81%E3%81%A1%E3%82%83%E8%BC%89%E3%82%8B%E3%80%8D\" rel=\"noopener noreferrer\" target=\"_blank\">高橋克典、愛車の白いベンツを“冬仕様”に⇒2m15cmの板も収まるルーフボックス</a></p></div><!-- start relEntries --><div class=\"related-entries related-entries--thumbs related-entries--recirc yr-related-entries\"><h3 class=\"related-entries__head\">Related...</h3><ul class=\"related-entries__list\"><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6affcedfe4b0976dc4a2a978\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/68c22ac0190000c34c34cb68.jpg?cache=mt2GzM5dTT&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6affcedfe4b0976dc4a2a978\">【画像】田中卓志、“冬の到来を告げる渡り野鳥”の撮影に成功⇨鮮やかな橙色に「綺麗な色」「貴重な映像」の声</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af92db2e4b0016f2eb7f25d\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/69d0fd651800001017a14e6e.jpg?cache=fl872WDFq6&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af92db2e4b0016f2eb7f25d\">井戸田潤、かわいい三菱「デリカミニ」を絶賛⇒値段を聞いてビックリ</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af1c0d5e4b0d2d11fa48282\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6ae09a55140000247de0171f.jpg?cache=QkDbfn6oRD&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af1c0d5e4b0d2d11fa48282\">ザブングル加藤、定価3000円の参考書を220円で発見⇒ブックオフ活用の資格取得術に「賢い」「さすがザブカト」の声</a></li></ul></div><!-- end relEntries --><p><a href=\"https://www.huffingtonpost.jp/entry/story_jp_6affcb91e4b0db044548f95b\">...クリックして全文を読む</a></p>",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6affcb91e4b0db044548f95b",
-    "published": "2026-11-20T05:49:34+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "91d648027458b0ff598b91b3c679734a23358656",
-    "source": "ハフポスト日本版",
-    "title": "“異変”に気づいたマーモット、光速で拒絶後はファイティングポーズ⇨「スゴい早業w」「人間味ある」と爆笑",
-    "summary": "<div class=\"content-list-component text\"><p><span style=\"font-weight: 400;\">爪切りを全力で拒否するマーモットの動画が、Xで話題になっています。</span></p><p><span style=\"font-weight: 400;\">【画像】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa48b0e4b0b6f4a957b664\">ちょこんと預けた前足が次の瞬間…!!</a></span></p><p><span style=\"font-weight: 400;\">投稿したのは、「ドクターマーモット」さん（@dr_marmot_）。</span></p><p><span style=\"font-weight: 400;\">「爪切りだとわかった瞬間に光の速度でお断りするマーモット」というコメントとともに動画を公開しました。</span></p><p><span style=\"font-weight: 400;\">そこには、飼い主の手に前足を乗せていたマーモットが、目にも止まらぬ速さで前足を引っ込める姿が映っています。</span></p><p><span style=\"font-weight: 400;\">飼い主に話を聞くと、マーモットの名前はまもちくん。2歳の男の子で、昨年2月に日本へやって来たヒマラヤマーモットの1号なのだとか。</span></p><p><span style=\"font-weight: 400;\">この日は伸びた爪を切ろうとしていて、1本目はスムーズに切れた後だったため、すでに爪切りだと気づいていたそう。</span></p><p><span style=\"font-weight: 400;\">「いつもはぼーっと虚無なので、急に俊敏に動いてびっくりでしたが、小さな子どもを相手にしているようでとても愛らしく感じました」と振り返ります。</span></p><p><span style=\"font-weight: 400;\">この投稿には「ホント人間味ある」「こんなに早く動けるんだ…」「スゴい早業ww」という声が相次ぎました。ふだんはご飯中や、ヘソ天で寝ているときに切っているとのこと。</span></p><p><span style=\"font-weight: 400;\">動画の最後にファイティングポーズをとっているとコメントもあり、「すぐに確認して、可愛さに悶えました」と明かします。</span></p><p><a href=\"https://roundglasssustain.com/photo-stories/himalayan-marmot-ladakh\"><span style=\"font-weight: 400;\">ヒマラヤマーモット</span></a><span style=\"font-weight: 400;\">はリス科の仲間で、インドやネパール、パキスタン、中国の標高2900〜5500メートルほどの高地に生息しています。木に登るリスとは異なり、草原の地中に巣穴を掘って暮らします。寒さから身を守る厚い毛皮をまとっていますが、厳しい冬を越すため、毎年6〜8カ月ほどを冬眠して過ごすといいます。</span></p><p><span style=\"font-weight: 400;\">【あわせて読む】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa5e1fe4b0b6f4a957bc87?6ra\" rel=\"noopener noreferrer\" target=\"_blank\">「たった4文字」で大喜びする犬の才能⇨限界突破のテンションに「宝くじ高額当選レベルの喜び方」の声</a></span></p></div><!-- start relEntries --><div class=\"related-entries related-entries--thumbs related-entries--recirc yr-related-entries\"><h3 class=\"related-entries__head\">Related...</h3><ul class=\"related-entries__list\"><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa48b0e4b0b6f4a957b664\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6afa494c180000198894c256.png?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa48b0e4b0b6f4a957b664\">【画像】“異変”に気づいたマーモット、光速で拒絶後はファイティングポーズ⇨「スゴい早業w」「人間味ある」と爆笑</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa6452e4b04eba4d44825a\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6afa68131500004a3113bb85.png?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa6452e4b04eba4d44825a\">俺には何かしらの才能があるはず⇨17年かけて“見つかった力”に「一生遊んで暮らせる」「初めて出合えた同じ特技」の声</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa4f50e4b04eba4d447d92\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6afa514d1800005a8994c266.png?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa4f50e4b04eba4d447d92\">8歳のピアノ演奏、聴き入る双子が尊すぎる...「お腹の中から古参ファン」「最高の観客」の声</a></li></ul></div><!-- end relEntries --><p><a href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa48aee4b0b6f4a957b663\">...クリックして全文を読む</a></p>",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6afa48aee4b0b6f4a957b663",
-    "published": "2026-11-20T03:01:40+00:00",
-    "matched_keywords": [
-      "中国",
-      "ネパール",
-      "パキスタン"
-    ]
-  },
-  {
-    "id": "7f4e0e6acc3f7c57324546de917beabeae616a73",
-    "source": "Yahoo!ニュース スポーツ",
-    "title": "「さすが、対応がアイドル」　中継には映らない卓球24歳女子の仕草に反響「笑顔が眩しい」(THE ANSWER)",
-    "summary": "卓球のWTTスターコンテンダー・マスカットの女子シングルス2回戦は現地19日、オマーン・マスカットで行なわれた。世界ランキング18位の長崎美柚（木下グループ）は、同82位のファン・シューハン（中国）に",
-    "link": "https://news.yahoo.co.jp/articles/c224a21fa1f420384b235ccab7d57060f9e55f56?source=rss",
-    "published": "2026-11-20T01:09:59+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "888f8d6ee74323266c98f4c729b8825b946dd945",
-    "source": "Yahoo!ニュース 経済",
-    "title": "外国籍の代表者でもYahoo!ショッピングに出店できる？出店審査サポートを英語・中国語・韓国語で開始（EC-Consulting Japan株式会社）(Yahoo!ニュース PR［PR］)",
-    "summary": "EC-Consulting Japan株式会社は、Yahoo!ショッピングの出店審査サポートについて、2026年11月17日に中国語（簡体字）と韓国語、11月18日に英語のページを公開し、代表者が外国",
-    "link": "https://news.yahoo.co.jp/articles/a91904dee02e38ea715fd6bc7ec8d75ad29a2954?source=rss",
-    "published": "2026-11-20T01:04:04+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "4d171c7f7c93542bcc08e667410fada68eb89380",
-    "source": "Yahoo!ニュース 経済",
-    "title": "中国雑貨大手「MINISO」、7～9月期は14％増収も減益　TOP TOYは一転減収に(36Kr Japan)",
-    "summary": "中国雑貨チェーン大手の名創優品集団（MINISO Group）は11月17日、2026年7～9月期の決算を発表した。売上高は前年同期比14.3％増の66億2500万元（約1600億円）、売上高総利益率",
-    "link": "https://news.yahoo.co.jp/articles/cf037e80bc8759eddf1d8be5e83e06ce512097fe?source=rss",
-    "published": "2026-11-20T01:02:12+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "6939f6a1bd64115afe7370570040c9914f4a0b37",
-    "source": "Yahoo!ニュース エンタメ",
-    "title": "ミス東大入江あんなアナ、横向きポーズのアオザイ姿に「グラビアアイドル」「写真集出せそう」(日刊スポーツ)",
-    "summary": "ミス東大2025の現役東大大学院生で、フリーアナウンサーの入江あんな（23）が19日までに、インスタグラムを更新。ベトナム旅行を報告した。【写真】ネイビー×白の上品アオザイで横向きポーズ 「番組の夏休",
-    "link": "https://news.yahoo.co.jp/articles/89cc7e81879223306aeab197aa05ea8965ed16d4?source=rss",
-    "published": "2026-11-20T00:55:00+00:00",
-    "matched_keywords": [
-      "ベトナム"
-    ]
-  },
-  {
-    "id": "e3ca3b6d7787c26f13b57011867c15d203c4bb2a",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中露が実務レベルで協調維持へ　中国の王毅外相が表明、首脳会談の共通認識実行目指す(産経新聞)",
-    "summary": "【深圳＝三塚聖平】中国の王毅外相は19日夜、広東省深圳で記者会見を行い、同日開かれた史上初の米中露による3カ国首脳会談を受け、米露両国とともに「実務レベルで意思疎通と協調を維持する」との考えを示した。",
-    "link": "https://news.yahoo.co.jp/articles/4a0ec7c7ce773d2c80b3aaed59fb427679647c39?source=rss",
-    "published": "2026-11-20T00:46:54+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "5a6a8dd2d0cd9afec5129a9bff86584027a0d111",
-    "source": "Yahoo!ニュース 国内",
-    "title": "富士山遭難「発見で1200万円」　懸賞金目的の登山で二次災害防ぐため監視(テレビ朝日系（ANN）)",
-    "summary": "今月8日、中国人の20代の男性が閉山中の富士山の吉田口5合目から1人で入山し、連絡が取れなくなりました。 警察などは10日から捜索を続けてきましたが、山道やシェルターなど確認できる範囲を終えたため、1",
-    "link": "https://news.yahoo.co.jp/articles/9b586b259ff0ce16f44b7a520bcf23fa2ba339a9?source=rss",
-    "published": "2026-11-20T00:46:50+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "1b80433a14281da33e1137ef4dd77d0cc1d57980",
-    "source": "Yahoo!ニュース 国際",
-    "title": "脱中国の動きに…中国バッテリーメーカーの切り札は「技術同盟」(中央日報日本語版)",
-    "summary": "中国のバッテリーメーカーが最近、各国の企業との「合従連衡」に乗り出している。中国製バッテリーへの依存度を下げようとする主要国の動きを突破するためだ。19日、業界によると、韓国のポスコ（POSCO）グル",
-    "link": "https://news.yahoo.co.jp/articles/71b4cc3ba2cb4f485c7af01056c3f3df6ddc9783?source=rss",
-    "published": "2026-11-20T00:46:13+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "ff8e671b751242a1f83cb5406f703b05d83c6502",
-    "source": "Yahoo!ニュース 国際",
-    "title": "蚊帳の外の高市外交　「米国頼み」限界浮き彫り、習氏とは会談できず(西日本新聞me)",
-    "summary": "高市早苗首相は就任後初の訪中で中国の習近平国家主席と握手を交わすにとどまり、短時間の会談も実現できなかった。関係改善への期待もあったが、中国側の空港での出迎えは各国首脳と比べて明らかに簡素で、首相周辺",
-    "link": "https://news.yahoo.co.jp/articles/90a0ff95f6c5e545ef6e14e381df8457576c4dae?source=rss",
-    "published": "2026-11-20T00:42:36+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "6eb2559b13aae44b53b368c90659f2b892cbe8fa",
-    "source": "Yahoo!ニュース 経済",
-    "title": "米、中国軍企業への輸出承認　AI半導体、今年5月時点(共同通信)",
-    "summary": "【ワシントン共同】米下院外交委員会は19日、米商務省が半導体大手エヌビディアとアドバンスト・マイクロ・デバイシズ（AMD）の人工知能（AI）半導体に関し、中国軍と関連のある「中国軍事企業」への輸出を承",
-    "link": "https://news.yahoo.co.jp/articles/e6c9f8cdffe48beb47b7d8ac10a159f010555b94?source=rss",
-    "published": "2026-11-20T00:36:29+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "f259a5e47d702347953f0e292babc49ba02a290d",
-    "source": "Yahoo!ニュース IT",
-    "title": "グーグルが中国系グループの関与を指摘　vCenterに認証不要の穴、修正前に2カ月超悪用(ビジネス＋IT)",
-    "summary": "ブロードコムは11月19日、仮想化基盤「VMware vCenter」の認証バイパスの脆弱性「CVE-2026-123890」（CVSS 9.8）の修正版を公開した。回避策はない。グーグルによると、中",
-    "link": "https://news.yahoo.co.jp/articles/99366efa8fe500d2e0722f0f2aca7c9179f4b3d8?source=rss",
-    "published": "2026-11-20T00:30:07+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "cf0e1a36cbdf6e2e7057b8d1c6f9781eaa5bbafb",
-    "source": "NHKニュース",
-    "title": "独首相「ヤルタ形式平和もたらさず」 大国外交をけん制",
-    "summary": "ウクライナを支援する有志連合の会合が開かれ、ドイツのメルツ首相はアメリカ、中国、ロシア3か国の首脳会談を踏まえ「ヤルタ形式は平和をもたらさない」と述べて、大国の頭越しの外交をけん制しました。",
-    "link": "https://news.web.nhk/newsweb/na/nd-20261120de78778",
-    "published": "2026-11-20T00:18:34+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "3aa3554c41bb47637c05a0a0dc8027689927cfd9",
-    "source": "東洋経済オンライン",
-    "title": "〈異例の措置〉ホワイトハウスが中国出発時にトランプ大統領の同行記者から携帯電話を回収､｢安全保障上の理由｣ | 政治・経済・投資 | 東洋経済オンライン",
-    "summary": "ホワイトハウスは､トランプ米大統領が中国を出発する際､同行記者団の携帯電話を取り上げた。異例の措置だ。トランプ氏は習近平国家主席､ロシアのプーチン大統領との会談を終え､19日に深圳を出発した。同行記…",
-    "link": "https://toyokeizai.net/articles/-/965409?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "published": "2026-11-20T00:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b92990bf4d34ccc588955d77f7b3d0b6e9f6450e",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「金正恩委員長と会う可能性ある」と言っていたトランプ大統領、アジア歴訪を終えて米国へ(中央日報日本語版)",
-    "summary": "トランプ米大統領は19日（現地時間）、中国深圳でのアジア太平洋経済協力会議（APEC）首脳会議への出席など一連の歴訪日程を終えて帰国の途に就いた。これを受け、中国で電撃的に実現する可能性に言及されてい",
-    "link": "https://news.yahoo.co.jp/articles/701a29402d94266bbbeba827cbc187a81b819d7f?source=rss",
-    "published": "2026-11-19T23:55:28+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "28117b39d5b397a22f474db054edba71c14b6315",
-    "source": "Yahoo!ニュース 国際",
-    "title": "１０月に日本を訪れた韓国人は１０３万人…「旅行自粛要請」で中国は半減(ハンギョレ新聞)",
-    "summary": "先月、日本を訪れた韓国人が100万人を超え、10月としては過去最高を記録したことが分かった。 19日、日本政府観光局（JNTO）の訪日観光客統計によると、先月の訪日外国人観光客数は391万2500人で",
-    "link": "https://news.yahoo.co.jp/articles/7bc6a5fda5646b1e94e9ed72fed483ae6eaf0d48?source=rss",
-    "published": "2026-11-19T23:49:32+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "389bada218fa40b27c1eec00b5d29d001c981a13",
-    "source": "Yahoo!ニュース 国際",
-    "title": "トランプ氏「いかなるAI規制にも反対」…習近平氏「AIは革新成長のエンジン」(中央日報日本語版)",
-    "summary": "19日に中国・深圳で開催されたアジア太平洋経済協力（APEC）首脳会議で、議長国である中国の習近平国家主席が人工知能（AI）協力とアジア太平洋自由貿易圏（FTAAP）を掲げ、「アジア太平洋共同体」の構",
-    "link": "https://news.yahoo.co.jp/articles/eede5785050c0d68f81d9779e237456b63fe5eed?source=rss",
-    "published": "2026-11-19T23:36:38+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "df7b39cc055cdff7ac9f360b8dcd14a77d4b8fc8",
-    "source": "Yahoo!ニュース 国際",
-    "title": "日米首脳電話会談「米中ロ首脳会談の詳細な説明あった」(ABEMA TIMES)",
-    "summary": "高市総理大臣はアメリカのトランプ大統領と電話会談を行い、きのう中国で行われた米中ロ首脳会談の詳細について、説明を受けたと明らかにしました。【映像】米中ロ首脳会談の様子高市総理大臣「米中首脳会談や米中ロ",
-    "link": "https://news.yahoo.co.jp/articles/5e1d13de19a269350c27e64f0293115e88c89227?source=rss",
-    "published": "2026-11-19T23:36:17+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "4122f7dbae0be53caabb2a66c1a43e0f1a3dfbb4",
-    "source": "Yahoo!ニュース 国際",
-    "title": "北朝鮮、トランプ氏に沈黙　党機関紙、金氏は内政傾注(共同通信)",
-    "summary": "【北京共同】中国・深センでのアジア太平洋経済協力会議（APEC）首脳会議に合わせて金正恩朝鮮労働党総書記との会談に意欲を示したトランプ米大統領に対し、北朝鮮の党機関紙、労働新聞は20日も反応を示さず、",
-    "link": "https://news.yahoo.co.jp/articles/26f2f7f556ec13d7955177bc9f567d8de0b91719?source=rss",
-    "published": "2026-11-19T23:30:49+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "2e4d146345a37e5d26e5684e305204e46c7485c5",
-    "source": "Yahoo!ニュース 国際",
-    "title": "10年ぶりに開かれた14億人市場…韓国流通業界「中国の内需・中国人観光客をつかめ」(中央日報日本語版)",
-    "summary": "韓中自由貿易協定（FTA）のサービス・投資分野（第2段階）の交渉が妥結し、10年来の「限韓令」の解除に対する期待が高まっている。人口14億人の巨大市場である中国を狙った現地進出が活発になるとの見通しが",
-    "link": "https://news.yahoo.co.jp/articles/d2cc574504cbcf287d3f6be923ac3174632c72bc?source=rss",
-    "published": "2026-11-19T23:26:28+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "af4b66d0bb306cc9e654d787c6a27180a96b4102",
-    "source": "Yahoo!ニュース 国際",
-    "title": "トランプ氏、プーチン氏と習氏に「非常に強いメッセージ」　ウクライナ巡る有志会合に電話参加(CNN.co.jp)",
-    "summary": "（CNN） トランプ米大統領の娘婿ジャレッド・クシュナー氏は19日、トランプ氏がドイツのベルリンで開かれた有志国連合の会合に電話で参加し、中国・深センで行ったロシア、中国両首脳との会談について、自身の",
-    "link": "https://news.yahoo.co.jp/articles/0b8699f1c3fddea1c396773918faa0e005c4f86b?source=rss",
-    "published": "2026-11-19T23:26:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "110db49f4bfc89d9af84faf8b7ec6dcdb9acd4c2",
-    "source": "Yahoo!ニュース 国際",
-    "title": "史上初 米中ロ首脳会談 「平和宣言」発表(ABEMA TIMES)",
-    "summary": "米中ロの3カ国は、史上初となった首脳会談のあと、核の不拡散やエネルギー安定供給といったテーマへの取り組みを確認する「平和宣言」を発表しました。【映像】米中ロ首脳会談 「平和宣言」を発表 中国メディアな",
-    "link": "https://news.yahoo.co.jp/articles/0c23caa5f98be7df88cabd505a17a7fe15bd7cba?source=rss",
-    "published": "2026-11-19T23:21:16+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "81f1108b0463236654ce1175325544acfa64f8c7",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「迷わず車を乗り捨てて！」異変を察知し慌てて逃げ出す女性→直後に“巨大な岩”が車を直撃する衝撃の瞬間 中国(ABEMA TIMES)",
-    "summary": "11月14日、渋滞中の道路で目を疑うような光景が目撃された。現場は中国・四川省の山間部を走る人気のドライブコースだ。【映像】巨大な岩が車に直撃する瞬間 映像には、白いダウンを着た女性が左側の斜面を不安",
-    "link": "https://news.yahoo.co.jp/articles/a24950e25f5f19d5681feb91429b4f8457af86a4?source=rss",
-    "published": "2026-11-19T23:21:16+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "db27f1b2f8d287f3ea776bf5b0132be6195c3b2d",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中ロ首脳の共同声明「核リスク低減と核拡散防止に向けて対話する」(中央日報日本語版)",
-    "summary": "史上初の首脳会談を開いた米国・中国・ロシアの首脳は、核リスクの低減と核拡散防止に向けて対話を行うことで合意するとともに、石油の生産・供給を拡大することで意見が一致した。19日の新華社通信によると、トラ",
-    "link": "https://news.yahoo.co.jp/articles/e8c7ce8bbee5363e1563686a5c606cb83436240a?source=rss",
-    "published": "2026-11-19T23:14:53+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "208f22c94fc1aa36e2ae827223d8bcbda03db625",
-    "source": "Yahoo!ニュース 国際",
-    "title": "韓国、輸出１兆ドルを突破…ドイツ・米国・中国に続き世界４番目(ハンギョレ新聞)",
-    "summary": "韓国の年間輸出額が史上初めて1兆ドルを超えた。ドイツ、米国、中国に続き、世界で4番目となる。 韓国政府は19日午後2時9分36秒の時点で暫定集計した結果、年間累計輸出額が1兆ドルに達したと発表した。1",
-    "link": "https://news.yahoo.co.jp/articles/662c9ffbfb78d13276b2db892f67a25bc00d42ba?source=rss",
-    "published": "2026-11-19T23:09:30+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "0849ce5dea7dcc58eae353794d2c2b913408744d",
-    "source": "Yahoo!ニュース 国際",
-    "title": "“中国スパイ疑惑”トランプ政権どこまで把握か　大統領長男もエヌビディア不可解取引(テレビ朝日系（ANN）)",
-    "summary": "中間選挙後のトランプ政権にも衝撃が走る、米半導体大手エヌビディア ジェンスン・フアン最高経営責任者（CEO）の辞任。中国の工作員と疑われる女性との関係発覚は、先端半導体の対中輸出のみならず、トランプ大",
-    "link": "https://news.yahoo.co.jp/articles/a18953513e096e589fea515341c509a0735fd664?source=rss",
-    "published": "2026-11-19T23:09:15+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "fbda933989f6814d1d7b3088ce0ed914389cfe2e",
-    "source": "NHKニュース",
-    "title": "米中ロ首脳会談の影響注視 同盟国・同志国と連携強化 日本政府",
-    "summary": "高市総理大臣は19日夜、アメリカのトランプ大統領と電話で会談し、アメリカと中国、ロシアの3か国の首脳会談などの内容について説明を受けました。政府は3か国の首脳会談の結果が国際情勢に与える影響を注視する…",
-    "link": "https://news.web.nhk/newsweb/na/nd-20261120de78749",
-    "published": "2026-11-19T23:04:33+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "d811c6c4e0e865d8bd99c6b87c68a181db4203c3",
-    "source": "Yahoo!ニュース IT",
-    "title": "ジェンスン・フアンの「いい人」イメージがどんどん崩れていく…(ギズモード・ジャパン)",
-    "summary": "「富豪になっても質素で謙虚で低姿勢」「いつも奥さんとの馴れ初めを自慢するファミリーマン」そんな庶民的イメージで愛されてきたアジアの誇り、NVIDIA創業者ジェンスン・フアン（63）ですが、中国人スパイ",
-    "link": "https://news.yahoo.co.jp/articles/ae688d858af0250a5504587f49d7dd473a47be02?source=rss",
-    "published": "2026-11-19T23:00:02+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "739c70e2699d3bb1b65be7f2a9bd3779616423c5",
-    "source": "Yahoo!ニュース 国際",
-    "title": "トランプ、習近平、プーチンが歴史的な3カ国首脳会談──核リスク低減と石油製品の増産・供給拡大で合意(Forbes JAPAN)",
-    "summary": "ドナルド・トランプ米大統領は現地時間11月19日、中国の習近平国家主席、ロシアのウラジーミル・プーチン大統領と歴史的な3カ国首脳会談を開いた。核軍縮、ウクライナでの戦争、イラン紛争が議題になると見込ま",
-    "link": "https://news.yahoo.co.jp/articles/9e7b86cec2046cde0b77c60aee5d5eb90a820408?source=rss",
-    "published": "2026-11-19T23:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "5574664f5e1b7ab37a7586d8a0ca4e5101015b3a",
-    "source": "Yahoo!ニュース 国際",
-    "title": "「外交惨事」防げるか…トランプ大統領のつなぎ留めに全力を注ぐ高市首相(中央日報日本語版)",
-    "summary": "「大きな成果となったのは、基本的価値を共有する民主主義国家である日本、米国、オーストラリア、インド、4カ国の首脳会合をマニラで開催したこと」。高市早苗首相は19日、中国深圳で開催されたアジア太平洋経済",
-    "link": "https://news.yahoo.co.jp/articles/77cd7b8163cb13d5f91c1255a632d906d68999a0?source=rss",
-    "published": "2026-11-19T22:57:27+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "5dd893fd392e588134520e0e17c277bd4842edcc",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米中露会談に警戒感、「ヤルタ方式で平和実現せず」とメルツ独首相　ウクライナ支援会合で(産経新聞)",
-    "summary": "【パリ＝三井美奈】ウクライナを支援する「有志国連合」の首脳級会合が19日、ドイツの首都ベルリンで開かれた。中国・深圳で米中露3カ国首脳会談が行われたのを受け、欧州ではウクライナ紛争の解決策が「頭越し」",
-    "link": "https://news.yahoo.co.jp/articles/2c853c247f4204963dba09f5c44c6cf322ea21a1?source=rss",
-    "published": "2026-11-19T22:56:35+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "4dbca7098a8414679805d5d43cec3ac2ece4ecd2",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国はなぜ日本にだけ怒るのか？　前駐中国大使・垂秀夫氏が語る、高市「台湾有事」答弁より根深い日中悪化の本質(文春オンライン)",
-    "summary": "日中関係悪化の本質はどこにあるのか。長年外交官の立場から中国に対峙してきた、立命館大学教授・前日本国駐中国特命全権大使の垂秀夫氏が語った。【画像】「台湾有事」答弁で中国の怒りを買った高市首相◆◆◆",
-    "link": "https://news.yahoo.co.jp/articles/bd4c87a816bdf311f5dcecd4a27f8d6e4f27ff62?source=rss",
-    "published": "2026-11-19T22:45:30+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "97f438bdbe77d1e0fbbbb8c5186889f88f35a5ed",
-    "source": "Yahoo!ニュース 国際",
-    "title": "トランプ氏、対イラン攻撃再開「年明け以降に動き見極める」　上院は攻撃制限決議案を否決(産経新聞)",
-    "summary": "【ワシントン＝杉本康士】トランプ米大統領は19日、米ニュースサイトのアクシオスに対し、「イランに関するいかなる決定も急いではいない。年明け以降に動きを見極めるつもりだ」と述べた。中国・深圳からワシント",
-    "link": "https://news.yahoo.co.jp/articles/bfed654ad70427d0a60dd70c380966ca49fbe77e?source=rss",
-    "published": "2026-11-19T22:38:12+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b3b47f47adc552f10b40256b2b2b3166de915f3b",
-    "source": "Yahoo!ニュース トピックス",
-    "title": "首相の中国訪問「新ヤルタ」警戒",
-    "summary": "",
-    "link": "https://news.yahoo.co.jp/pickup/6603228?source=rss",
-    "published": "2026-11-19T22:35:06+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "dad56f4aab6f13616755b423dea50ea4df5e45b4",
-    "source": "NHKニュース",
-    "title": "初の米中ロ首脳会談 国際秩序や国際情勢への影響が焦点",
-    "summary": "アメリカ、中国、ロシアによる初めての3か国の首脳会談が19日、中国の※深センで開かれました。会談の中で3か国の首脳は、世界の問題に中心となって取り組み、国際秩序を主導しようとする姿勢を演出していて、今…",
-    "link": "https://news.web.nhk/newsweb/na/nd-20261120de78735",
-    "published": "2026-11-19T21:00:00+00:00",
-    "matched_keywords": [
-      "中国"
     ]
   }
 ]
