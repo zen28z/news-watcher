@@ -1,5 +1,181 @@
 [
   {
+    "id": "46984df345fc5516b81504cf130bde89124dc002",
+    "source": "Yahoo!ニュース IT",
+    "title": "KimiとClaude、英AISIの最難関サイバー攻撃試験を突破できず(あたらしい経済)",
+    "summary": "英国のAIセキュリティー研究所（AI Security Institute：AISI）が、AIによる自律的なサイバー攻撃能力の評価結果を12月8日に公表した。評価対象は、中国のムーンショットAI（Mo",
+    "link": "https://news.yahoo.co.jp/articles/f9442e32491a9a3bf3a199428b52d74c9b178010?source=rss",
+    "published": "2026-12-10T04:28:18+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "a76d7e16dafa018bbec30006e649297d48411d41",
+    "source": "Yahoo!ニュース 経済",
+    "title": "中国 鉄鉱石輸入3カ月連続減　11月1億980万トン(日刊産業新聞)",
+    "summary": "中国の11月の鉄鉱石輸入量は、1億980万トンと1億トン強が6カ月続いた。前年同月比0・7％減り、3カ月連続減少したが、国内産より割安な海外産の鉄鉱石のニーズは依然強く、1―11月合計は11億7023",
+    "link": "https://news.yahoo.co.jp/articles/bbaed25030adc6bd1a40dbad581081e46219e1d0?source=rss",
+    "published": "2026-12-10T04:22:36+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0026ef826f51e4e2508fd67df4f485c21616cae3",
+    "source": "Yahoo!ニュース 経済",
+    "title": "中国鉄スクラップ価格　直近反発、下げ止まり(日刊産業新聞)",
+    "summary": "11月に大幅に下落していた中国の鉄スクラップ価格が12月に入り、下げ止まりの動きを見せている。鋼材市況が直近反発し、鉄鉱石価格も上がったことで溶銑コストが上がったことなどが要因。ただ、冬場の不需要期で",
+    "link": "https://news.yahoo.co.jp/articles/090e89e45b1edc2dadd87ae362da766634c03231?source=rss",
+    "published": "2026-12-10T04:21:43+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "20ebaad60612532452066f2150c42e95bce3fb15",
+    "source": "Yahoo!ニュース スポーツ",
+    "title": "「日本バドミントン界のアイドルに奪われた」　韓国冷や汗…20歳女子の大健闘は「青天の霹靂！」(THE ANSWER)",
+    "summary": "バドミントンのワールドツアーファイナルズは10日、中国・杭州で女子シングルスの1次リーグを行い、世界ランキング8位の宮崎友花は同1位のアン・セヨン（韓国）と対戦。1-2で逆転負けを喫し金星を逃した。た",
+    "link": "https://news.yahoo.co.jp/articles/eb89f8788576e9d7e55b4b4d7480610abbc46b78?source=rss",
+    "published": "2026-12-10T04:19:10+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "99fc898fd1567bd67426d952d381469471463e18",
+    "source": "Yahoo!ニュース スポーツ",
+    "title": "世界ジュニア4連覇の18歳・島田麻央 初シニアGPファイナルへ「ワクワクとドキドキ」【フィギュア GPファイナル】(テレ東スポーツ)",
+    "summary": "フィギュアスケートのグランプリ（GP）ファイナル（12月10日開幕／中国・重慶）を前に、世界ジュニア選手権4連覇の島田麻央（18＝木下グループ）が前日練習を終え、大会への意気込みを語った。【独占インタ",
+    "link": "https://news.yahoo.co.jp/articles/028a4945bffada0d5352f1cdb84a7918397a1344?source=rss",
+    "published": "2026-12-10T04:01:49+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "c439b7d3ddc0354287db79ad2caa47f0977d2fc8",
+    "source": "Yahoo!ニュース スポーツ",
+    "title": "五輪銅メダリスト・中井亜美 GP初制覇へ「強い気持ちをしっかり持ちながら」日本勢3人での出場に心強さ【フィギュア GPファイナル】(テレ東スポーツ)",
+    "summary": "フィギュアスケートのグランプリ（GP）ファイナル（12月10日開幕／中国・重慶）を前に、ミラノ・コルティナ五輪女子シングルス銅メダリストの中井亜美（18＝TOKIOインカラミ）が前日練習を終え、大会へ",
+    "link": "https://news.yahoo.co.jp/articles/fd3b85f01984be651c785db1f3214cf613cb0f92?source=rss",
+    "published": "2026-12-10T03:54:53+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "66565c9a17bf78a89ba561f877f0c7f339ad8382",
+    "source": "Yahoo!ニュース 経済",
+    "title": "中国車の販売禁止法案を可決　米下院、15年間(共同通信)",
+    "summary": "【ワシントン共同】米下院は9日、中国製自動車の米国内での販売を15年間禁止する法案を可決した。上院が可決してトランプ大統領が署名すれば成立する。来年1月1日の施行に向けて迅速な審議に取り組んできたが、",
+    "link": "https://news.yahoo.co.jp/articles/e26b9e861ef4ee8314c14f0a4f5c99a827daa143?source=rss",
+    "published": "2026-12-10T03:43:04+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "8370f5ff8049f9230e608a0e4b55d9c3620cd7c3",
+    "source": "毎日新聞",
+    "title": "欧州委、経済安保強化政策を発表　中国依存度の低減を念頭に",
+    "summary": "",
+    "link": "https://mainichi.jp/articles/20261210/k00/00m/030/065000c",
+    "published": "2026-12-10T03:02:03+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "139df83af387afb584ae2107b0bbd68eab53a671",
+    "source": "毎日新聞",
+    "title": "スリム化図る国連が邦人採用を強化するワケ　日本は中国に警戒心",
+    "summary": "",
+    "link": "https://mainichi.jp/articles/20261209/k00/00m/030/044000c",
+    "published": "2026-12-10T03:00:18+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "73b9167cc4526a919b712ea47265d2d99ca63efa",
+    "source": "Yahoo!ニュース 国際",
+    "title": "日本のAV女優を起用するケースも…中国製ゲームの広告、扇情性で物議(朝鮮日報日本語版)",
+    "summary": "「私と一緒に冒険に出ませんか」 スカートの丈が短いメイド服を着た女性キャラクターが頭を下げて笑うたびに、体の特定部位が過度に揺れた。最近、ソウル地下鉄2号線江南駅の乗り換え通路や、弘大・竜山一帯の大型",
+    "link": "https://news.yahoo.co.jp/articles/e7680b7ffb2503f4f73316d862b807c3944272e9?source=rss",
+    "published": "2026-12-10T02:55:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "4a4734e2f94de2f6044631643b4dd7b10fb2ec75",
+    "source": "Yahoo!ニュース 国際",
+    "title": "ジェンスン・フアン氏に背を向けた米国人、46％が否定評価…52％が「AIは人類に有害」(中央日報日本語版)",
+    "summary": "中国のスパイ疑惑を受けている女性との不倫スキャンダルに包まれたエヌビディアのジェンスン・フアン最高経営責任者（CEO）に対し、米国人の半数近くが否定的な評価を下していることがわかった。人工知能（AI）",
+    "link": "https://news.yahoo.co.jp/articles/9b5feac6093ca5624108ae9fbe61dea40ed75ab3?source=rss",
+    "published": "2026-12-10T02:36:47+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "baa223a73070105b07eac6edc830d1eb3d2087eb",
+    "source": "Yahoo!ニュース 国際",
+    "title": "ハノイで1500億円規模のトランプタワー建設計画、対米関税交渉にどう絡んでいるのか？(Forbes JAPAN)",
+    "summary": "ベトナム当局は、首都ハノイにトランプブランドの超高層ビルを建設する計画を公表し、手続きを迅速に進めていると明らかにした。完成すればハノイで最も高いビルになるという。米国がベトナム製品に最大35％の関税",
+    "link": "https://news.yahoo.co.jp/articles/a0ab46de9c94084dccbb209956f5823db92a63b3?source=rss",
+    "published": "2026-12-10T02:30:00+00:00",
+    "matched_keywords": [
+      "ベトナム"
+    ]
+  },
+  {
+    "id": "195a7b88ec64a88d51cebb80b359337c0e79d570",
+    "source": "東洋経済オンライン",
+    "title": "ヨーロッパで強まる対中警戒､弱体化を狙って極右･極左ポピュリズムを利用した分断外交を加速する中国のロビー活動 | 政治・経済・投資 | 東洋経済オンライン",
+    "summary": "欧州の分断を狙う中国が､極右･極左のポピュリズム勢力に巧みに接近･操作する現実。影響は経済から政治､さらには安全保障分野にまで拡大している。欧州議会や各国選挙の舞台裏で蠢く中国のロビー戦略の実態とは…",
+    "link": "https://toyokeizai.net/articles/-/967039?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "published": "2026-12-10T02:30:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0a5a45b6a566f18b2443ada740d416814dc6a67a",
+    "source": "NHKニュース",
+    "title": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+    "summary": "アメリカの半導体大手、「エヌビディア」は、中国の情報機関の協力者とされる女性や社内の幹部の女性と親密な関係にあったジェンスン・フアンCEOの新たな報酬体系を公表し、年間の基本給を1ドルに減額すると明ら…",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261210de89395",
+    "published": "2026-12-10T02:17:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "9ed01531d68967a8e06dabe1dd012e18e63325f9",
+    "source": "Yahoo!ニュース 国際",
+    "title": "米太平洋軍司令官「自信深める中国、台湾侵攻の時期が近づいている」(朝鮮日報日本語版)",
+    "summary": "米太平洋軍司令官のサミュエル・パパロ司令官は最近、中国が急速な軍事力増強により、台湾を武力で占領できるという自信を深めているとして、「その時期がますます近づいている」と述べた。サミュエル・パパロ司令官",
+    "link": "https://news.yahoo.co.jp/articles/0fd77812478c0f0a50a9b18c0da9ebcf59525a92?source=rss",
+    "published": "2026-12-10T01:49:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "0a947fa6a6d0b42c0725ab88413a40fc27457638",
+    "source": "ハフポスト日本版",
+    "title": "横浜ゴムのタイヤ「LT151R」など7商品リコール、7029本。空気漏れで走行不能になるおそれ",
+    "summary": "<div class=\"content-list-component text\"><p>タイヤメーカーの横浜ゴムが、同社が製造する小型トラック・バン用タイヤ「LT151R」や「ice GUARD iG91」など計7商品について、タイヤ（サイドウォール部）の不具合によるリコールを国土交通省に届け出た。</p><p>【画像】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6b19f705e4b0d3b4e938221f\">今回の不具合箇所はここ</a></p><p>消費者庁の<a href=\"https://www.recall.caa.go.jp/result/detail.php?rcl=00000036088&amp;screenkbn=03\" rel=\"noopener noreferrer\" target=\"_blank\">公開情報</a>によると、対象は2026年5月31日から6月6日までに製作された小型トラック・バン用タイヤの12型式、7商品、計7029本。</p><p>製造管理が不十分だったため、タイヤの構成部材に異物が混入したものがあるとされる。そのため、サイドウォール（タイヤ側面）部の部材同士の接着力が不足しており、使用過程で部材の間に空気が浸入して膨らみが生じ、最悪の場合、空気が漏れて走行不能になるおそれがあるとしている。</p><p>なお、本件は2026年8月27日付ですでにリコールの届け出を行っていたものの、その後の調査で新たな不具合原因が判明したため、対象範囲を拡大して新たに届け出たものだ。</p><p>2027年1月5日から対応を開始し、該当する識別記号のタイヤを良品と交換する。問い合わせは横浜ゴムのタイヤリコール受付窓口（専用フリーダイヤル：0120-606-872）で受け付けている。</p><h2><strong>リコール対象製品（12型式・計7商品）</strong></h2><p>・LT151R（小型トラック・バン用）型式：195/75 R15 109/107L、195/85 R15 113/111L、195/85 R16 114/112L、205/70 R16 111/109L、205/85 R16 117/115N</p><p>・ice GUARD iG91（バン用）型式：185/75 R15 106/104L、195/80 R15 107/105L</p><p>・PARADA PA03（バン用）型式：215/65 R16C 109/107S</p><p>・Y785R（小型トラック用）型式：205/80 R17.5 120/118N</p><p>・BluEarth-VAN RY55（バン用）型式：195/80 R15 107/105Q</p><p>・GEOLANDAR X-AT（小型トラック用）型式：LT235/65 R17 109/105Q</p><p>・MY807（小型トラック用）型式：195/85 R16 114/112L</p><p>【あわせて読みたい】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6af64abce4b0653429067a8f\">「トヨタ」30車種リコール、計9.6万台。アルファード、ノア、ヴォクシーなど。エアバッグ膨張装置に不具合</a></p></div><!-- start relEntries --><div class=\"related-entries related-entries--thumbs related-entries--recirc yr-related-entries\"><h3 class=\"related-entries__head\">Related...</h3><ul class=\"related-entries__list\"><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b19f705e4b0d3b4e938221f\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6b19fb2a1800000562d9ab1d.jpeg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b19f705e4b0d3b4e938221f\">【画像】今回の不具合箇所はここ</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b137cbee4b0a71739b216ae\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6b138520160000ffdcba25a4.jpeg?cache=9pjsP42XFk&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b137cbee4b0a71739b216ae\">中国車のBYD「シーライオン6」1699台リコール。全周囲モニターの映像が映らないおそれ</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b0fcfc3e4b0d2eeb4349217\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6b0fd96b1600006c90ba215c.jpeg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b0fcfc3e4b0d2eeb4349217\">正月に飾る黄色い花、絶対注意して。「毎年飾ってる」「庭で咲いた」と報告も…誤食で心臓麻痺などの恐れ</a></li></ul></div><!-- end relEntries --><p><a href=\"https://www.huffingtonpost.jp/entry/story_jp_6b19f705e4b0d3b4e938221d\">...クリックして全文を読む</a></p>",
+    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b19f705e4b0d3b4e938221d",
+    "published": "2026-12-10T01:38:17+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
     "id": "75da25071cc17600ba4142333f16e15e8f0aaa19",
     "source": "Yahoo!ニュース スポーツ",
     "title": "日本の25歳に敗れた卓球元世界1位に中国辛辣「収穫ゼロ」　相次ぐ嘆きの声「もう笑うしかない」(THE ANSWER)",
@@ -7246,314 +7422,6 @@
     "summary": "【北京共同】中国紙、新京報は26日、中国内陸部にある四川省宜賓市の小中高一貫の学校で、生徒が休み時間に四川の方言で会話したところ、教師に規律違反と認定されたと報じた。中国国内では四川のほかにもさまざま",
     "link": "https://news.yahoo.co.jp/articles/7ad254d4ec6d991405dfccd9d6243c3c9b2d8b3f?source=rss",
     "published": "2026-11-26T06:17:57+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "44622f4c71ce4e33c33339be59ccede06627d284",
-    "source": "ハフポスト日本版",
-    "title": "【白菜は全部これにして】レンチンして和えるだけ！超簡単な「白菜の副菜3選」",
-    "summary": "<div class=\"content-list-component text\"><p>JA全農広報部は11月20日、公式Instagramを更新。白菜を使った「電子レンジで作れる副菜3選」のレシピを紹介し、話題になっています。</p><p>【画像】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6b07a659e4b01d8bd1db7bfa\" rel=\"noopener noreferrer\" target=\"_blank\">白菜を使った「電子レンジで作れる副菜」レシピ</a></p><p>今回紹介されたのは、「白菜のおかかポン酢和え」「白菜のピリ辛ナムル」「白菜とコーンの塩バターしょうゆ蒸し」の3品です。</p><p>いずれも作り方は簡単。まず、白菜200gを加熱可能な袋に入れ、電子レンジ（600W）で約1分半加熱します。粗熱が取れたら水気をしっかり絞り、あとはそれぞれの材料と和えるだけです。</p><h3><strong>白菜のおかかポン酢和え</strong></h3><p>・白菜（1cm幅）…200g<br />・かつお節…1袋（2g）<br />・ポン酢しょうゆ…大さじ1<br />・いりごま…小さじ1</p><h3><strong>白菜のピリ辛ナムル</strong></h3><p>・白菜（1cm幅）…200g<br />・ごま油…小さじ2<br />・コチュジャン…小さじ1<br />・鶏がらスープの素…少々<br />・砂糖…小さじ1/2<br />・にんにくチューブ…2cm<br />・いりごま…小さじ1</p><h3><strong>白菜とコーンの塩バターしょうゆ蒸し</strong></h3><p>・白菜（1cm幅）…200g<br />・ホールコーン…50g<br />・有塩バター…10g<br />・しょうゆ…小さじ1<br />・塩、粗びきこしょう…各少々</p><p>JAグループ「<a href=\"https://life.ja-group.jp/food/shun/detail?id=10\" rel=\"noopener noreferrer\" target=\"_blank\">とれたて大百科</a>」によると、白菜は中国原産の野菜で、日本では日清・日露戦争に出兵した兵士が種を持ち帰ったことをきっかけに、本格的に栽培されるようになりました。水分が多く低カロリーで、カリウムやビタミンCを比較的多く含んでいます。</p><p>【あわせて読みたい】<a href=\"https://www.huffingtonpost.jp/entry/story_jp_6afa7111e4b04eba4d448592\" rel=\"noopener noreferrer\" target=\"_blank\">もち米で作る「もっちもちドーナツ」がシンプルでおいしすぎる。JA全農のレシピが話題</a></p><p></p></div><!-- start relEntries --><div class=\"related-entries related-entries--thumbs related-entries--recirc yr-related-entries\"><h3 class=\"related-entries__head\">Related...</h3><ul class=\"related-entries__list\"><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b07a659e4b01d8bd1db7bfa\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6b07a738160000560aba1706.jpeg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6b07a659e4b01d8bd1db7bfa\">【画像】【白菜は全部これにして】レンチンして和えるだけ！超簡単な「白菜の副菜3選」</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af66a44e4b06534290680b8\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/6af66edf150000f62713b95d.jpeg?ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6af66a44e4b06534290680b8\">柿はこの方法で保存して！鮮度を保ちシャーベットのような食感も楽しめるコツを全農が紹介</a></li><li class=\"related-entries__list__item yr-related-entry\"><a class=\"related-entries__image\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afd22c7e4b02da00c035e9a\"><img class=\"related-entries__image__src\" src=\"https://img.huffingtonpost.com/asset/672b27161900002d00ea6d60.jpg?cache=86gGlgZSEi&amp;ops=480_270\" /></a><a class=\"related-entries__title entry__link--omit yr-card-headline\" href=\"https://www.huffingtonpost.jp/entry/story_jp_6afd22c7e4b02da00c035e9a\">【里芋、まだゆでてるの？】一瞬でつるんと皮がむける！里芋の簡単おいしいレシピ3選</a></li></ul></div><!-- end relEntries --><p><a href=\"https://www.huffingtonpost.jp/entry/story_jp_6b07a000e4b01f494a02e806\">...クリックして全文を読む</a></p>",
-    "link": "https://www.huffingtonpost.jp/entry/story_jp_6b07a000e4b01f494a02e806",
-    "published": "2026-11-26T04:07:57+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "4dfc73d062666f50703108a348af6dc6c6fd603a",
-    "source": "朝日新聞",
-    "title": "激化する、日本と高市首相を攻撃する中国の言説を追う　NYTが分析",
-    "summary": "",
-    "link": "https://www.asahi.com/articles/ASVCT2J8KVCTUHBI00LM.html?ref=rss",
-    "published": "2026-11-26T04:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "e2d089229e2836c62e8e1eab43410acbb183f037",
-    "source": "GIGAZINE",
-    "title": "Kimi K3をベースにコーディング能力を増強したAIモデル「SWE-2.1」が登場",
-    "summary": "アメリカに拠点を置くAI開発企業のCognitionがAIモデル「SWE-2.1」を現地時間の2026年11月24日に発表しました。中国製AIモデル「Kimi K3」をベースに開発されており、コーディング能力が大幅に引き上げられています。<p><b><a href=\"https://gigazine.net/news/20261126&#45;swe&#45;2&#45;1&#45;coding&#45;ai/\">続きを読む...</a></b></p>",
-    "link": "https://gigazine.net/news/20261126-swe-2-1-coding-ai/",
-    "published": "2026-11-26T02:05:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b3d3ff7126e77bab4d9d4a86019a72e2db3c1d5c",
-    "source": "Yahoo!ニュース 経済",
-    "title": "テンセント、7～9月期クラウド35％増収　AI投資拡大で営業利益7％減(36Kr Japan)",
-    "summary": "中国IT大手のテンセント（騰訊控股）がこのほど発表した2026年7～9月期決算は、売上高が前年同期比8％増の2073億4000万元（約5兆円）、営業利益は7％減の591億5000万元（約1兆4000億",
-    "link": "https://news.yahoo.co.jp/articles/6ef24c3f86c727e6c50d06347fd227822a5857f6?source=rss",
-    "published": "2026-11-26T01:01:17+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "207f3c62c38e687decbca3e222baba18b100eb9d",
-    "source": "Yahoo!ニュース 国際",
-    "title": "トランプ政権の新関税、日本は12.5％から最大15％にアップ　20％になる恐れも(産経新聞)",
-    "summary": "【ワシントン＝塩原永久】米通商代表部（USTR）は25日、日本や中国、欧州連合（EU）を含む14カ国・地域を対象とした新たな関税措置を発表した。各国・地域の過剰生産能力に対処するためだと主張している。",
-    "link": "https://news.yahoo.co.jp/articles/875729d48a42811c74190557f7e1c00f90d62c69?source=rss",
-    "published": "2026-11-26T00:58:38+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "259931b5bac8d6cd696b126e83c56abdea9939db",
-    "source": "Yahoo!ニュース 国内",
-    "title": "タラップ騒動　自民外交部会で高市首相の振る舞い評価も政府側に苦言「安全確保に万全を」(産経新聞)",
-    "summary": "中国・深圳で開かれたアジア太平洋経済協力会議（APEC）首脳会議を巡っては、ホスト国・中国による高市早苗首相に対する接遇の在り方に関心が集まる格好となった。象徴的なのが、政府専用機とタラップの間に生じ",
-    "link": "https://news.yahoo.co.jp/articles/448236cf10302bad8b8e5b5f41f96ade2d40ec11?source=rss",
-    "published": "2026-11-26T00:57:13+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "8171ed36807d87317b077f58dc4961d042681671",
-    "source": "Yahoo!ニュース 国際",
-    "title": "中国企業転職の韓国人が現地で3年近く拘禁　情報機関への半導体技術流出通報で(聯合ニュース)",
-    "summary": "【ソウル聯合ニュース】中国企業に転職した韓国人エンジニアが、半導体技術が海外に流出している疑いがあると自国の情報当局に通報したところ中国でスパイ容疑で拘束され、3年近く拘禁状態にあることが、26日分か",
-    "link": "https://news.yahoo.co.jp/articles/85235c1ad575c55fba346d69a801105bdb019029?source=rss",
-    "published": "2026-11-26T00:51:57+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "4840e89492852502e6be441cff6542e40e4cec29",
-    "source": "Yahoo!ニュース 国内",
-    "title": "中国船2隻が領海侵入(共同通信)",
-    "summary": "第11管区海上保安本部によると、26日午前7時40分ごろから、沖縄県・尖閣諸島周辺の領海に中国海警局の船2隻が相次いで侵入した。",
-    "link": "https://news.yahoo.co.jp/articles/536d978abfe2806e559d383acf77f49863f1f724?source=rss",
-    "published": "2026-11-26T00:40:01+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "f906f073798339889742875b2ebaf6a5e8ecac47",
-    "source": "Yahoo!ニュース 国際",
-    "title": "ナンバー2に値する人物を排除する「唯我独尊・習近平」(中央日報日本語版)",
-    "summary": "24日、中国共産党の中央政治局委員を務める上海市のトップ、陳吉寧書記（62）が失脚し、中国政界が揺れ動いている。1年後に迫った第21回党大会で権力の頂点に立つ政治局常務委員会（現7人）入りが最有力視さ",
-    "link": "https://news.yahoo.co.jp/articles/cfe6fea854825be226099c14c8736e9a9b067484?source=rss",
-    "published": "2026-11-26T00:30:15+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "19188724ff9cf3451c6727bb9bf95719aa474d77",
-    "source": "Yahoo!ニュース 経済",
-    "title": "「ベトナムなら物価が安いから、1万円でもかなり暮らせる」と友人から聞きました。食事や交通費に使う場合、日本円「1万円」で何日生活できるのでしょうか？(ファイナンシャルフィールド)",
-    "summary": "「ベトナムは物価が安いので、1万円でも数日過ごせる」と聞いたことがある人もいるかもしれません。実際、ベトナムでは日本より安く食事や移動ができる場合があります。ただし、利用する飲食店や交通手段によって、",
-    "link": "https://news.yahoo.co.jp/articles/6c66c1c5df30413d1fb71c2c19f8886a473ba8e2?source=rss",
-    "published": "2026-11-26T00:30:01+00:00",
-    "matched_keywords": [
-      "ベトナム"
-    ]
-  },
-  {
-    "id": "723523a9ec7da6a8503bddf255a8c3f532121edc",
-    "source": "Yahoo!ニュース 国際",
-    "title": "トランプ大統領、フアン氏の恩赦まで示唆…「中国共産党式の毛沢東主義か」高まる批判(ハンギョレ新聞)",
-    "summary": "米国のトランプ大統領がエヌビディア（NVIDIA）のジェンスン・フアン最高経営責任者（CEO）の復帰を主導したことについて、国家資本主義的な振る舞いであり、企業のモラルハザードを招きかねないとの批判が",
-    "link": "https://news.yahoo.co.jp/articles/0deacc7ff90bfd8feb90dd717f74a248a10cf4c6?source=rss",
-    "published": "2026-11-26T00:09:44+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "24b62d757bb537dee0bd161c1146b9894d9b3395",
-    "source": "Yahoo!ニュース 科学",
-    "title": "中国が有人宇宙船「神舟24号」打ち上げ　3時間半後に中国宇宙ステーションへ到着(sorae 宇宙へのポータルサイト)",
-    "summary": "中国は日本時間2026年11月25日に「長征2号F」ロケットの打ち上げを実施しました。搭載されていた宇宙船「神舟24号」は予定されていた軌道へ無事投入され、CSS（中国宇宙ステーション）「天宮」へのド",
-    "link": "https://news.yahoo.co.jp/articles/0889d7b2551f3277a98d221de695d39154147dcc?source=rss",
-    "published": "2026-11-26T00:04:23+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "dd143ad9fa546bbc91d0ed2915f8335f2045692c",
-    "source": "Yahoo!ニュース 国際",
-    "title": "エヌビディアCEOは「捜査対象ではない」と説明受けた　バンス副大統領(CNN.co.jp)",
-    "summary": "（CNN） バンス米副大統領は25日、米半導体大手エヌビディアの最高経営責任者（CEO）に復帰したジェンスン・フアン氏について、捜査対象ではないと連邦政府当局者から説明を受けたと明らかにした。中国の情",
-    "link": "https://news.yahoo.co.jp/articles/52bcdaf1919ee0d46814ebe576417cb5e097e1b4?source=rss",
-    "published": "2026-11-25T23:48:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "78c8dec897641dcd89bba034e5970241010e87dd",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米が14の国と地域に新関税 日本は最大15％(ABEMA TIMES)",
-    "summary": "アメリカ通商代表部＝USTRは日本や中国など14の国と地域に新たな関税措置を導入する案を発表しました。日本は、最大15％が上限となります。【映像】米が14の国と地域に新たな関税措置の導入を発表 新たな",
-    "link": "https://news.yahoo.co.jp/articles/ac1066e2d69b16522407160c9e9a4e9e7830ba0f?source=rss",
-    "published": "2026-11-25T23:42:16+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b81fb9441723914c794eb2e742441273dcf2da08",
-    "source": "Yahoo!ニュース 国際",
-    "title": "駐韓中国大使、李大統領への「親中」批判に「韓中関係の悪化が韓国のためになるのか」(中央日報日本語版)",
-    "summary": "中国の戴兵駐韓大使は25日、一部で「李在明（イ・ジェミョン）政権は親中傾向にある」と批判されていることについて、「中国のような大きな隣国と良好な関係を維持することが果たして韓国にとって不利なことなのか",
-    "link": "https://news.yahoo.co.jp/articles/a725fb6f1f48d7839ca0d1403847de5f961e5e2b?source=rss",
-    "published": "2026-11-25T23:36:15+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "055d6459c6b1e716d816b0cdca7994a93f1d60fe",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米国で1900円だったメード・イン・チャイナのトランプ　中国ネット通販では驚き価格　北京春秋(産経新聞)",
-    "summary": "少し前のことになるが、米ワシントンで開かれた米中首脳会談を取材するため現地を訪れた。出張の合間に、小学生の息子に土産を買うため売店を回った。息子からのリクエストは「米国らしい面白いもの」。悩んだ末、ト",
-    "link": "https://news.yahoo.co.jp/articles/15e7c000642875d5474187af9c6cfbc20357dddb?source=rss",
-    "published": "2026-11-25T23:19:03+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "763c1e04e59faa95631e5dc3345386b1549dece3",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米が日本など14カ国・地域に新関税　「過剰生産」理由、合意水準は維持へ(産経新聞)",
-    "summary": "【ワシントン＝塩原永久】米通商代表部（USTR）は25日、日本や中国、欧州連合（EU）を含む14カ国・地域を対象とした新たな関税措置を発表した。各国・地域の過剰生産能力を理由に挙げている。通商法301",
-    "link": "https://news.yahoo.co.jp/articles/e62d263d70d64df6977cdf6f285a08a601142836?source=rss",
-    "published": "2026-11-25T23:16:13+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "1e0db8a155676dc886b7f82683a1a5296bc79ee7",
-    "source": "毎日新聞",
-    "title": "高市首相も見てほしい　インドネシア日本兵を追う「ロンガの海」",
-    "summary": "",
-    "link": "https://mainichi.jp/articles/20261125/k00/00m/040/216000c",
-    "published": "2026-11-25T23:00:16+00:00",
-    "matched_keywords": [
-      "インドネシア"
-    ]
-  },
-  {
-    "id": "c87bf0b5c5c5a4af36ba81bb99975b3063839f64",
-    "source": "Yahoo!ニュース 国際",
-    "title": "激しい炎と凄まじい衝撃波でがれきが四散…中国・石油精製工場でタンクローリー爆発、建物が炎に包まれる瞬間 中国(ABEMA TIMES)",
-    "summary": "11月14日、中国東部・江蘇省にある石油精製工場で爆発事故が起きた。 公開された映像には、まだ人が残っていたのか、奥の建物の窓から明かりが漏れている様子が映っている。その直後、轟音とともに爆発が発生し",
-    "link": "https://news.yahoo.co.jp/articles/29d88b75615595920020ee1b2d16c6e87b94890f?source=rss",
-    "published": "2026-11-25T22:57:15+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "cfd36ff732db5894b864984a95d8f1067cca5d81",
-    "source": "Yahoo!ニュース 国際",
-    "title": "米当局「アリス・フアン、ジェンスン・フアン氏との不倫中に中国に情報提供…夫は重要な人物」(中央日報日本語版)",
-    "summary": "米情報当局が、エヌビディアのジェンスン・フアン最高経営責任者（CEO）と不倫関係にあったアリス・フアン氏（中国名・黄楽）が中国の情報機関に実際に情報を渡していたことを議会に報告したという。【写真】20",
-    "link": "https://news.yahoo.co.jp/articles/d25521242c6e0a9fd9ead72b73c5d0fc1334abff?source=rss",
-    "published": "2026-11-25T22:25:37+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "0bdbea0469f75d3280d9d88ffd53c35975bf6450",
-    "source": "Yahoo!ニュース 国内",
-    "title": "関東～近畿は日差しが届き空気が乾燥　沖縄は激しい雨に注意　今日26日(木)の天気(日本気象協会tenki.jp)",
-    "summary": "今日11月26日は、北海道や東北、北陸は昼頃まで雨や湿った雪が降るでしょう。関東から近畿は午前中を中心に晴れて、空気の乾燥した状態が続きそうです。中国、四国、九州は雲が多く、夕方以降は雨の降る所がある",
-    "link": "https://news.yahoo.co.jp/articles/233cf0751f6a5cd0d6394414f7162102d1e1677d?source=rss",
-    "published": "2026-11-25T21:58:47+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "2b3ddc3fc1b9531d2494eefd767a7915519b237c",
-    "source": "毎日新聞",
-    "title": "トランプ米政権:米　14カ国・地域新関税　中国・EUなど　日本は最大15％",
-    "summary": "",
-    "link": "https://mainichi.jp/articles/20261126/ddm/001/030/102000c",
-    "published": "2026-11-25T17:04:53+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "84a0c3f475b4bf88027a537ca2499f94b2d87700",
-    "source": "Yahoo!ニュース 国際",
-    "title": "北朝鮮外交拠点代表を戻すとスイス(共同通信)",
-    "summary": "【ジュネーブ共同】北朝鮮が平壌にあるスイスの外交拠点事務所の閉鎖を求めたことを巡り、スイス外務省は25日の声明で、事務所の代表を中国・北京の大使館に戻す手続きを進めているとした。",
-    "link": "https://news.yahoo.co.jp/articles/2f108a4e49a9c3724e353beb4d91e0f533fb95cd?source=rss",
-    "published": "2026-11-25T15:26:48+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "7bf292244fc2da48928fec1cff43c224db0e49a8",
-    "source": "Yahoo!ニュース 経済",
-    "title": "日本など14カ国・地域に新関税　米検討、合意の15％は超えず(共同通信)",
-    "summary": "【ワシントン共同】米通商代表部（USTR）は25日、日本や中国、欧州連合（EU）など14カ国・地域への新たな関税を検討していると正式に発表した。日本からの輸入品に対する関税率は、日米の合意に基づく15",
-    "link": "https://news.yahoo.co.jp/articles/c4c77fa2c61ed207b347f083ad999f9253ae4f62?source=rss",
-    "published": "2026-11-25T15:03:46+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "c7005f835b389ee031cc7800f072f9509424fd5a",
-    "source": "朝日新聞",
-    "title": "米国、新関税の意向表明　日本や中国、EUなど14カ国・地域が対象",
-    "summary": "",
-    "link": "https://www.asahi.com/articles/ASVCT21SVVCTUHBI00VM.html?ref=rss",
-    "published": "2026-11-25T14:37:25+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "0b2213d75c7fd907a5272dd403108bcb6f24a443",
-    "source": "Yahoo!ニュース 経済",
-    "title": "米、14カ国・地域への新関税検討正式発表(共同通信)",
-    "summary": "【ワシントン共同】米通商代表部（USTR）は25日、日本や中国、欧州連合（EU）など14カ国・地域への新たな関税を検討していると正式に発表した。日本からの輸入品に対する関税率は、15％の特例措置の水準",
-    "link": "https://news.yahoo.co.jp/articles/6eba4528bfe581bd366e4820a017da36e9cfde2b?source=rss",
-    "published": "2026-11-25T14:29:09+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "e9ac9a466b7f70de02472c2f4ff1cda810b5735c",
-    "source": "Yahoo!ニュース 経済",
-    "title": "米国が14カ国地域への新関税検討、報道(共同通信)",
-    "summary": "【ワシントン共同】米通商代表部（USTR）は25日、日本や中国、欧州連合（EU）など14カ国・地域に新たな関税を課すことを検討していると明らかにした。欧米メディアが報じた。",
-    "link": "https://news.yahoo.co.jp/articles/570053380671b016e3cd74fdb7ed55e2f21d812a?source=rss",
-    "published": "2026-11-25T14:01:29+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "6712e428ac4247588b4d5a7a79935dbd6c09a125",
-    "source": "Yahoo!ニュース スポーツ",
-    "title": "篠塚大登が出場キャンセル　ユース五輪2冠の17歳・川上流星が日本代表入り＜卓球・混合団体ワールドカップ2026＞(Rallys)",
-    "summary": "＜卓球・混合団体ワールドカップ2026 日時：11月29日〜12月6日 場所：成都（中国）＞【写真】混合W杯出場キャンセルとなった篠塚大登25日、日本卓球協会は、中国・成都で29日に開幕する混合団体ワ",
-    "link": "https://news.yahoo.co.jp/articles/8be7e46673bae8299e50b4420bc9282430c780b4?source=rss",
-    "published": "2026-11-25T13:38:00+00:00",
     "matched_keywords": [
       "中国"
     ]
