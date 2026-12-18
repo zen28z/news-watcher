@@ -1,5 +1,60 @@
 [
   {
+    "id": "5fdd27993c4c2ac9dd0d0bd454d1c71b5e50663c",
+    "source": "Yahoo!ニュース スポーツ",
+    "title": "中国開催で「精神的な葛藤あったかも…」　千葉百音のGPF銅メダルをカナダ局称賛「心奪われた」(THE ANSWER)",
+    "summary": "フィギュアスケートのグランプリ（GP）ファイナルが12日まで中国・重慶で行われ、女子シングルの千葉百音（木下グループ）は合計224.40点で3位に入った。フリーでの演技構成点は71.35点で全体1位。",
+    "link": "https://news.yahoo.co.jp/articles/33674a8ea0750ca4e28b2ae2fdab185d7fa29eb6?source=rss",
+    "published": "2026-12-18T19:43:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "db957110cfab4ed7b9293ed6c63adca112b80704",
+    "source": "毎日新聞",
+    "title": "米中:台湾巡るトランプ氏発言　「中国発表、不正確」　米当局指摘",
+    "summary": "",
+    "link": "https://mainichi.jp/articles/20261219/ddm/007/030/059000c",
+    "published": "2026-12-18T17:02:02+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "4724c77528aee8ac48942507a81193c0f14cc49b",
+    "source": "毎日新聞",
+    "title": "台湾:エヌビディア製チップ　中国へ密輸、摘発　台湾当局",
+    "summary": "",
+    "link": "https://mainichi.jp/articles/20261219/ddm/007/030/057000c",
+    "published": "2026-12-18T17:02:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "15da2d2ae4aa85a09057b915123485f09b263262",
+    "source": "毎日新聞",
+    "title": "中国政府、日本の安保3文書改定に抗議　「強烈な不満と反対」",
+    "summary": "",
+    "link": "https://mainichi.jp/articles/20261219/k00/00m/030/006000c",
+    "published": "2026-12-18T16:38:19+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "3ecd8f8a48cef72f23f1bcadb79b60490443f72e",
+    "source": "Yahoo!ニュース 国際",
+    "title": "専守防衛を逸脱と中国　「軍拡の道開かれた」(共同通信)",
+    "summary": "【北京共同】中国外務省は18日、安全保障関連3文書を改定した日本政府を非難し「専守防衛の原則から著しく逸脱し、地域の平和と安定を脅かしている」とする談話を発表した。国営通信新華社は、防衛費が大幅に増額",
+    "link": "https://news.yahoo.co.jp/articles/c10e35ce9f47671311930196082e02ed939e77d3?source=rss",
+    "published": "2026-12-18T15:27:46+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
     "id": "f851e2ff166d2fc002b2a09ad974c7cfc6b1fb9c",
     "source": "Yahoo!ニュース 国際",
     "title": "中国外務省、3文書改定に反発する談話発表(共同通信)",
@@ -6877,17 +6932,6 @@
     "published": "2026-12-04T20:50:00+00:00",
     "matched_keywords": [
       "インドネシア"
-    ]
-  },
-  {
-    "id": "c8afb0fd6075c191c6318c0810c7b3fd3dd6ba43",
-    "source": "毎日新聞",
-    "title": "米エヌビディア:フアン氏、中国流出認める　米公聴会　エヌビディア半導体",
-    "summary": "",
-    "link": "https://mainichi.jp/articles/20261205/ddm/001/020/124000c",
-    "published": "2026-12-04T17:05:38+00:00",
-    "matched_keywords": [
-      "中国"
     ]
   }
 ]
