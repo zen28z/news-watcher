@@ -1,5 +1,82 @@
 [
   {
+    "id": "11f09450e0d504c7bc78e5b80b8f27a6f564833b",
+    "source": "Yahoo!ニュース 経済",
+    "title": "先週は日経平均上昇　米FRB重視の物価指数に注目(テレビ朝日系（ANN）)",
+    "summary": "先週の日経平均株価は、アメリカと中国が半導体分野で協力するという報道などを受け、後半にかけて上昇しました。 今週末はクリスマスです。海外では、短縮取引や休場も予定されています。ニッセイ基礎研究所井出真",
+    "link": "https://news.yahoo.co.jp/articles/22d3b230958938133c19ff4e80c1d93e8ede9407?source=rss",
+    "published": "2026-12-21T01:05:43+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "725284409c59bf3fdada869a25cadda3987c7be3",
+    "source": "Yahoo!ニュース 経済",
+    "title": "人型ロボット、7〜9月の世界出荷1万6000台超　中国勢5社で85％、首位はAGIBOT(36Kr Japan)",
+    "summary": "市場調査会社Counterpoint Researchは12月3日、2026年7～9月期の人型ロボット（ヒューマノイド）の世界出荷台数が1万6000台を超え、1～9月の累計では3万8000台を突破した",
+    "link": "https://news.yahoo.co.jp/articles/d4300f46012a2d404718b31898ef50bdd975076d?source=rss",
+    "published": "2026-12-21T01:00:58+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "bf4085bb4c00497000cfd7d5709a13c20e7ad8a2",
+    "source": "Yahoo!ニュース 国際",
+    "title": "中国、韓国人と推定される外国人を「違法宣教活動」容疑で相次ぎ処罰・国外追放(中央日報日本語版)",
+    "summary": "中国の裁判所が、事業や貿易を名目にビザを取得して入国した後、宣教活動を行った外国人8人に実刑判決を言い渡した。このうち7人については中国国営メディアが姓を韓国式に表記しており、韓国人である可能性が指摘",
+    "link": "https://news.yahoo.co.jp/articles/4ad8855d228d72782dce3e2ebaed3c0fd327d82c?source=rss",
+    "published": "2026-12-21T00:03:55+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "9b233d345680e51b33dd1669c439480adef9fa73",
+    "source": "Yahoo!ニュース 国際",
+    "title": "「傘をパイプと見間違えた」 米当局職員の銃撃で韓国系女性死亡…アジア系社会に衝撃(中央日報日本語版)",
+    "summary": "米サンフランシスコで連邦当局職員の銃撃により韓国系教師が死亡した事件が遅れて明らかになった。状況は異なるものの、11月末に中国系の料理人がニューヨークの地下鉄で暴行を受けた後に死亡した事件と重なり、ア",
+    "link": "https://news.yahoo.co.jp/articles/62f5f50467c4dbed7ecb95b8fafd5963477d8e1c?source=rss",
+    "published": "2026-12-21T00:00:54+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "144b92c6940e78c8db1932ddc8c63177d207613d",
+    "source": "Yahoo!ニュース 国際",
+    "title": "米上院、半導体規制法案を可決　エヌビディア問題受け(共同通信)",
+    "summary": "【ワシントン共同】米上院は20日、先端半導体の輸出規制を強化する包括法案を全会一致で可決した。米エヌビディアの先端半導体が中国に流出したとされる問題を受けて、議会で検討が進んでいた。法案は下院に送られ",
+    "link": "https://news.yahoo.co.jp/articles/f64e9f90fe968b114427c712cbca7a8f33a53c2c?source=rss",
+    "published": "2026-12-20T23:52:29+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "b04393a9db49063c2232df69dfa098719f882bcd",
+    "source": "Yahoo!ニュース 国際",
+    "title": "中国製最高級電気自動車でブレーキ欠陥…2万5000台をリコール(中央日報日本語版)",
+    "summary": "中国ファーウェイと江淮自動車（JAC）が共同開発した高級電気自動車「マエストロV800」でブレーキの設計ミスが確認され、2万5000台に対するリコールが決まった。中国国営新華社通信などによると、中国工",
+    "link": "https://news.yahoo.co.jp/articles/5dae8c9268bedd72992a215a24bde15069c2300c?source=rss",
+    "published": "2026-12-20T23:35:57+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "344636435e225e5c6e64c90dde825b815fdcf47a",
+    "source": "Yahoo!ニュース 国際",
+    "title": "関西財界の代表団が訪中 中国要人との面会目指す(ABEMA TIMES)",
+    "summary": "日中関係の冷え込みが続く中、関西財界の代表団が北京を訪れています。中国政府要人との面会を目指していて、関係改善につなげたい考えです。【映像】関西財界の代表団が訪中 中国要人との面会目指す 関西経済連合",
+    "link": "https://news.yahoo.co.jp/articles/44d75b472db7b6fc541a0a85fd8afd43acf52b10?source=rss",
+    "published": "2026-12-20T23:21:17+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
     "id": "71a9bf1ff88f93cfec708c5f470977c37425c4e2",
     "source": "Yahoo!ニュース 経済",
     "title": "「やば⋯」ガンダムSEEDとコラボしたバイクが中国で登場！ カラーリングとデザインでひと目でわかるほどクオリティがスゴい⋯。ホンダ「NS125FX 自由高达联名限量版」(webオートバイ)",
@@ -6851,39 +6928,6 @@
     "summary": "米国家安全保障局（NSA）が米政府のセキュリティ認可を受けた人だけ人工知能（AI）を活用した敏感な暗号研究ができるようにすることを検討しているとロイター通信が報道した。規制が現実化する場合、核心研究に",
     "link": "https://news.yahoo.co.jp/articles/4cb4057bab684dad3d420dc5fe2b78f5f085f0d4?source=rss",
     "published": "2026-12-07T01:58:56+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b37d882b3c55e47948b9caf2a97d35f894809d4d",
-    "source": "Yahoo!ニュース 経済",
-    "title": "日本車の牙城、なぜ崩れたのか。中国車、世界39市場でシェア逆転(36Kr Japan)",
-    "summary": "2026年4月に開かれた第47回バンコク国際モーターショーで、中国車の存在感が際立った。主催者が発表した会期中の予約台数は、中国ブランドの総予約数が初めて日本勢を上回った。ブランド別では、中国電気自動",
-    "link": "https://news.yahoo.co.jp/articles/22a422f518985bb203397a0c2cafdfae45603f3f?source=rss",
-    "published": "2026-12-06T23:00:01+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "b8f4cab8fd05bd201a1bf6a82dbcb56fed2af301",
-    "source": "Yahoo!ニュース スポーツ",
-    "title": "【卓球】中国の牙城は高い…張本美和「1Gも取ることができなかった」日本は２大会連続銀メダル(日刊スポーツ)",
-    "summary": "＜卓球：ITTF混合団体（W杯）ワールドカップ＞◇6日◇最終日◇中国・成都◇決勝 日本が中国に1－8で敗れ、2大会連続で準優勝となった。8ゲーム先取のリレー方式のもと、初優勝を目指したものの、過去3大",
-    "link": "https://news.yahoo.co.jp/articles/2a74ef3b7697c742875ad2913cb557a21688ce02?source=rss",
-    "published": "2026-12-06T22:54:36+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "3f59e4f64b4a20af8ca15e772a13a602227c188e",
-    "source": "Yahoo!ニュース スポーツ",
-    "title": "【卓球】日本は１ゲームしか奪えず…王国・中国に１―８で敗戦　混合団体Ｗ杯は２大会連続銀(日刊スポーツ)",
-    "summary": "＜卓球：ITTF混合団体（W杯）ワールドカップ＞◇6日◇最終日◇中国・成都◇決勝 日本が中国に1－8で敗れ、2大会連続で準優勝となった。【写真】張本美和 8ゲーム先取（各3マッチ）のリレー方式のもと、",
-    "link": "https://news.yahoo.co.jp/articles/343664569708d09c91ff59592ba2b8a2151a42dc?source=rss",
-    "published": "2026-12-06T22:52:11+00:00",
     "matched_keywords": [
       "中国"
     ]
