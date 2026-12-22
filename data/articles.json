@@ -1,5 +1,49 @@
 [
   {
+    "id": "26d49af1f9b68efbbd2398249ec2aef718767653",
+    "source": "GIGAZINE",
+    "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
+    "summary": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中で、2028年までに運用量は3倍になると見積もられています。<p><b><a href=\"https://gigazine.net/news/20261222&#45;inner&#45;monglia&#45;data&#45;center/\">続きを読む...</a></b></p>",
+    "link": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+    "published": "2026-12-22T13:30:00+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "e007f9a3e987c51eed251288d20580931d4a00d5",
+    "source": "Yahoo!ニュース 国際",
+    "title": "中国長沙市元トップ処分　花火工場爆発で38人死亡(共同通信)",
+    "summary": "【広州共同】中国湖南省瀏陽市の花火製造工場で5月に発生した大規模爆発を巡り、共産党中央規律検査委員会は企業などへの監督に不備があったとして、瀏陽市を管轄する長沙市のトップだった呉桂英・元長沙市党委員会",
+    "link": "https://news.yahoo.co.jp/articles/80bd59066eaeeb2bb8be860f5d40ddcf65689468?source=rss",
+    "published": "2026-12-22T12:41:30+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
+    "id": "375d564482b62535da56316a4cb8657840b492a8",
+    "source": "Yahoo!ニュース 国際",
+    "title": "観光客が乗ったバナナボートに高速ボートが突っ込む…女性1人が死亡、インドネシアで起きた衝撃の事故映像(ニューズウィーク日本版)",
+    "summary": "観光客を乗せたバナナボートに高速ボートが接近し、そのまま衝突する。楽しいはずの海でのレジャーが、一瞬にして悲劇へと変わった。【映像】観光客を乗せたバナナボートに高速ボートが突っ込む…上空から捉えられた",
+    "link": "https://news.yahoo.co.jp/articles/dfb9112f6d22052c720e87b296bb02cd74cd727a?source=rss",
+    "published": "2026-12-22T12:02:57+00:00",
+    "matched_keywords": [
+      "インドネシア"
+    ]
+  },
+  {
+    "id": "04ad6310645d650ef6ec1bcfb6308f98bcdc28bf",
+    "source": "Yahoo!ニュース 科学",
+    "title": "中国が「長征6号改」を打ち上げ　「遥感50号05星」を軌道投入(sorae 宇宙へのポータルサイト)",
+    "summary": "CASC（中国航天科技集団）は日本時間2026年12月19日、中国・山西省の太原衛星発射センターから「長征6号改（Long March 6A）」ロケットを打ち上げ、搭載されていた「遥感50号05星」を",
+    "link": "https://news.yahoo.co.jp/articles/3b3c312eb70ce5c32498b93889f95e8e7647f187?source=rss",
+    "published": "2026-12-22T12:02:29+00:00",
+    "matched_keywords": [
+      "中国"
+    ]
+  },
+  {
     "id": "19a73f4d52a4baa22e87dd039e705b178b84714c",
     "source": "Yahoo!ニュース スポーツ",
     "title": "松島輝空が1位キープ　トップ10内で日本勢が国・地域別で最多に｜卓球男子世界ランキング（2026年第52週）(Rallys)",
@@ -7047,28 +7091,6 @@
     "summary": "",
     "link": "https://www.asahi.com/articles/ASVD42HRXVD4UEFT004M.html?ref=rss",
     "published": "2026-12-08T21:00:00+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "5f6ffacfba8dcab1a38c6f0357b5791f10a7fb36",
-    "source": "Yahoo!ニュース スポーツ",
-    "title": "【サッカー】U20アジアカップの組み合わせ決定　山口智監督の日本はヨルダン、オマーン、インドと同組　韓国は北朝鮮、イラクと同居(スポーティングニュース日本版)",
-    "summary": "2027年3月から中国で開かれるAFC U20アジアカップの組み合わせ抽選が12月8日、中国・杭州で行われ、山口智監督が率いる日本はグループDでヨルダン、オマーン、インドと同じ組に入った。アジアサッカ",
-    "link": "https://news.yahoo.co.jp/articles/b81689107faa4ebb0cc91adfb5b0e24238e3526a?source=rss",
-    "published": "2026-12-08T13:01:37+00:00",
-    "matched_keywords": [
-      "中国"
-    ]
-  },
-  {
-    "id": "ec2dcad29c11ff5a9a4c7f9ffe9cc2af7e360386",
-    "source": "Yahoo!ニュース スポーツ",
-    "title": "U-20日本代表、アジアカップの組み合わせ決定！ ヨルダン、オマーン、インドと同組に(フットボールチャンネル)",
-    "summary": "日本サッカー協会（JFA）は8日、AFC U20アジアカップ中国2027の組み合わせ抽選会が中国の杭州で行われ、日本はグループDに入ったと発表した。【画像】サッカーU-21日本代表の予想フォーメーショ",
-    "link": "https://news.yahoo.co.jp/articles/62c9bf61624846a9b2d7de17cdca1941f88fbbd8?source=rss",
-    "published": "2026-12-08T12:54:29+00:00",
     "matched_keywords": [
       "中国"
     ]
